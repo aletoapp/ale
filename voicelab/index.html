@@ -5,82 +5,232 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0a0a0f">
 
+  <title>VoiceLab — Processador de Voz Grátis | Alexandre Torres</title>
+  <meta name="description" content="Processador de voz grátis no navegador: presets de locução, EQ, compressor, de-esser, reverb e limiter. Exporte em WAV, sem upload do áudio.">
+  <meta name="author" content="Alexandre Torres">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://alexandretorres.com.br/voicelab/">
+  <link rel="alternate" hreflang="pt-BR" href="https://alexandretorres.com.br/voicelab/">
+  <link rel="alternate" hreflang="x-default" href="https://alexandretorres.com.br/voicelab/">
+
+  <!-- PWA / ícones -->
   <link rel="manifest" href="manifest.json">
+  <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="VoiceLab">
+  <meta name="application-name" content="VoiceLab">
   <link rel="apple-touch-icon" href="img/icon-180.png">
-
   <link rel="icon" type="image/png" sizes="512x512" href="img/icon-512.png">
   <link rel="icon" type="image/png" sizes="192x192" href="img/icon-192.png">
   <link rel="icon" type="image/png" sizes="32x32"  href="img/favicon-32.png">
 
-  <title>VoiceLab — Processador de Voz</title>
-  <meta name="description" content="Processe, ajuste e exporte sua voz diretamente no navegador. Presets de locução, EQ, compressor, de-esser, reverb, stereo e limiter — sem upload do áudio.">
-  <meta name="author" content="Alexandre Torres">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="canonical" href="https://alexandretorres.com.br/voicelab/">
-
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://alexandretorres.com.br/voicelab/#software",
-        "name": "VoiceLab",
-        "url": "https://alexandretorres.com.br/voicelab/",
-        "description": "Processe, ajuste e exporte sua voz diretamente no navegador. Presets de locução, EQ, compressor, de-esser, reverb, stereo e limiter — sem upload do áudio.",
-        "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web Browser",
-        "inLanguage": "pt-BR",
-        "isAccessibleForFree": true,
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" },
-        "author": { "@id": "https://alexandretorres.com.br/#person" },
-        "isPartOf": { "@id": "https://alexandretorres.com.br/at-lab/#service" }
-      },
-      {
-        "@type": "WebPage",
-        "@id": "https://alexandretorres.com.br/voicelab/#webpage",
-        "url": "https://alexandretorres.com.br/voicelab/",
-        "name": "VoiceLab — Processador de Voz",
-        "description": "Processe, ajuste e exporte sua voz diretamente no navegador. Presets de locução, EQ, compressor, de-esser, reverb, stereo e limiter — sem upload do áudio.",
-        "inLanguage": "pt-BR",
-        "isPartOf": { "@id": "https://alexandretorres.com.br/#website" },
-        "about": { "@id": "https://alexandretorres.com.br/voicelab/#software" },
-        "breadcrumb": { "@id": "https://alexandretorres.com.br/voicelab/#breadcrumb" }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": "https://alexandretorres.com.br/voicelab/#breadcrumb",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://alexandretorres.com.br/" },
-          { "@type": "ListItem", "position": 2, "name": "AT-LAB", "item": "https://alexandretorres.com.br/at-lab/" },
-          { "@type": "ListItem", "position": 3, "name": "VoiceLab", "item": "https://alexandretorres.com.br/voicelab/" }
-        ]
-      }
-    ]
-  }
-  </script>
-
+  <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://alexandretorres.com.br/voicelab/">
   <meta property="og:site_name" content="VoiceLab">
-  <meta property="og:title" content="VoiceLab — Processador de Voz">
-  <meta property="og:description" content="Processe, ajuste e exporte sua voz diretamente no navegador — 100% local e gratuito.">
+  <meta property="og:title" content="VoiceLab — Processador de Voz Grátis">
+  <meta property="og:description" content="Processe, ajuste e exporte sua voz direto no navegador — 100% local, gratuito e sem upload do áudio.">
   <meta property="og:image" content="https://alexandretorres.com.br/voicelab/img/og.jpg">
+  <meta property="og:image:secure_url" content="https://alexandretorres.com.br/voicelab/img/og.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="VoiceLab — processador de voz no navegador, por Alexandre Torres">
   <meta property="og:locale" content="pt_BR">
 
+  <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="VoiceLab — Processador de Voz">
+  <meta name="twitter:title" content="VoiceLab — Processador de Voz Grátis">
+  <meta name="twitter:description" content="Processe, ajuste e exporte sua voz direto no navegador — 100% local, gratuito e sem upload do áudio.">
   <meta name="twitter:image" content="https://alexandretorres.com.br/voicelab/img/og.jpg">
-</head>
+  <meta name="twitter:image:alt" content="VoiceLab — processador de voz no navegador, por Alexandre Torres">
 
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <!-- Dados estruturados -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://alexandretorres.com.br/voicelab/#software",
+      "name": "VoiceLab",
+      "alternateName": "VoiceLab — Processador de Voz",
+      "url": "https://alexandretorres.com.br/voicelab/",
+      "description": "Processador de voz grátis no navegador: presets de locução, EQ, compressor, de-esser, reverb e limiter. Exporte em WAV, sem upload do áudio.",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web Browser",
+      "browserRequirements": "Requer suporte à Web Audio API (Chrome 66+, Firefox 76+, Safari 14+, Edge 79+)",
+      "inLanguage": "pt-BR",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "BRL"
+      },
+      "featureList": [
+        "Presets de locução (Podcast, YouTube, Instagram, Audiobook, Rádio, Curso Online)",
+        "Equalizador de 3 bandas",
+        "Compressor, De-esser e Limiter",
+        "Reverb e Stereo",
+        "High Pass Filter",
+        "Exportação em WAV PCM 16-bit",
+        "Biblioteca de projetos salva localmente no navegador",
+        "Processamento local, sem upload do áudio"
+      ],
+      "screenshot": "https://alexandretorres.com.br/voicelab/img/og.jpg",
+      "image": "https://alexandretorres.com.br/voicelab/img/og.jpg",
+      "author": {
+        "@id": "https://alexandretorres.com.br/#person"
+      },
+      "publisher": {
+        "@id": "https://alexandretorres.com.br/#person"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://alexandretorres.com.br/voicelab/#webpage"
+      },
+      "isPartOf": {
+        "@id": "https://alexandretorres.com.br/at-lab/#service"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://alexandretorres.com.br/voicelab/#webpage",
+      "url": "https://alexandretorres.com.br/voicelab/",
+      "name": "VoiceLab — Processador de Voz Grátis",
+      "description": "Processador de voz grátis no navegador: presets de locução, EQ, compressor, de-esser, reverb e limiter. Exporte em WAV, sem upload do áudio.",
+      "inLanguage": "pt-BR",
+      "isPartOf": {
+        "@id": "https://alexandretorres.com.br/#website"
+      },
+      "about": {
+        "@id": "https://alexandretorres.com.br/voicelab/#software"
+      },
+      "mainEntity": {
+        "@id": "https://alexandretorres.com.br/voicelab/#software"
+      },
+      "primaryImageOfPage": {
+        "@id": "https://alexandretorres.com.br/voicelab/#primaryimage"
+      },
+      "breadcrumb": {
+        "@id": "https://alexandretorres.com.br/voicelab/#breadcrumb"
+      }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://alexandretorres.com.br/voicelab/#primaryimage",
+      "url": "https://alexandretorres.com.br/voicelab/img/og.jpg",
+      "contentUrl": "https://alexandretorres.com.br/voicelab/img/og.jpg",
+      "width": 1200,
+      "height": 630,
+      "caption": "VoiceLab — Processador de Voz no navegador"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://alexandretorres.com.br/voicelab/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Início",
+          "item": "https://alexandretorres.com.br/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AT-LAB",
+          "item": "https://alexandretorres.com.br/at-lab/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "VoiceLab",
+          "item": "https://alexandretorres.com.br/voicelab/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://alexandretorres.com.br/voicelab/#faq",
+      "isPartOf": {
+        "@id": "https://alexandretorres.com.br/voicelab/#webpage"
+      },
+      "inLanguage": "pt-BR",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Para que servem o Compressor, De-esser e Limiter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "São processadores de dinâmica que tornam a voz mais consistente e profissional. O Compressor reduz a diferença entre os momentos mais altos e mais baixos da fala. O De-esser remove sibilâncias excessivas (sons de \"s\" e \"ch\" que ficam metálicos). O Limiter garante que o arquivo exportado nunca ultrapasse o teto digital, evitando distorção. Todos podem ser ativados/desativados individualmente via toggle."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso de conexão com a internet para usar o VoiceLab?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Após baixar o arquivo HTML, o VoiceLab funciona completamente offline. O único momento em que a internet é necessária é ao abrir o arquivo pela primeira vez, para carregar as fontes do Google Fonts. Todo o processamento de áudio é feito localmente no seu dispositivo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Meu áudio é enviado para algum servidor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nunca. O VoiceLab usa a Web Audio API nativa do navegador. Seu arquivo de áudio é carregado localmente, processado no dispositivo e exportado para o próprio dispositivo. O processamento do áudio não depende de servidor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais navegadores são suportados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todos os navegadores modernos com suporte à Web Audio API: Google Chrome (v66+), Mozilla Firefox (v76+), Safari (v14+) e Microsoft Edge (v79+). Não funciona no Internet Explorer. Para a melhor experiência, recomendamos Chrome ou Edge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso usar o áudio exportado em qualquer editor de vídeo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O VoiceLab exporta em WAV PCM 16-bit, o formato mais universalmente compatível para edição de áudio e vídeo. Funciona sem nenhuma configuração extra no Camtasia, DaVinci Resolve, Adobe Premiere, Final Cut Pro, CapCut e qualquer outro editor. Por ser sem perda (lossless), o arquivo exportado mantém toda a qualidade do processamento aplicado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Para que serve a Biblioteca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Biblioteca permite salvar projetos localmente no navegador e retomá-los depois. O VoiceLab também apresenta a área “Continuar de onde parou” para facilitar o acesso aos projetos recentes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso usar em produções comerciais?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O VoiceLab é completamente gratuito e livre para uso pessoal, educacional e comercial. Não há restrições de licença sobre o áudio processado pela ferramenta. Você é livre para usar o áudio exportado em vídeos, podcasts, cursos e qualquer outra produção."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é o limite de tamanho de arquivo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não existe um limite imposto pelo VoiceLab. O limite prático é a memória disponível no seu dispositivo e as restrições do seu navegador. Em geral, arquivos de até 500MB funcionam sem problemas. Para arquivos muito grandes, o processamento e a exportação podem levar alguns segundos a mais."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <!-- Fontes: uma única requisição, com preconnect e display=swap -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@300;400&family=Syne:wght@400;700;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 /* ── TOKENS ────────────────────────────────────────────────── */
 :root {
