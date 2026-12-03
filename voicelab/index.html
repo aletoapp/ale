@@ -109,7 +109,7 @@ body {
   font-weight: 400;
   line-height: 1.7;
   overflow-x: hidden;
-  padding-top: 150px;
+  padding-top: 160px;
 }
 
 /* ── GRAIN TEXTURE ─────────────────────────────────────────── */
@@ -353,11 +353,13 @@ code, .mono     { font-family: 'DM Mono', monospace; }
       .nav-dropdown-trigger { font-size: 10px; padding: 8px 8px; }
     }
 
-    @media (max-width: 640px) {
-      nav { min-height: 60px; padding: 12px 20px; }
+    @media (max-width: 900px) {
+      nav { min-height: 60px; height: 60px; padding: 0 20px; }
       .nav-links {
         display: none;
         position: fixed;
+        max-height: calc(100vh - 60px);
+        overflow-y: auto;
         top: 60px;
         left: 0;
         right: 0;
@@ -1920,6 +1922,8 @@ footer strong { color: rgba(245,240,232,0.7); font-weight: 400; }
    RESPONSIVE
 ══════════════════════════════════════════════════════════════ */
 @media (max-width: 900px) {
+  .masthead { top: 60px; }
+  .masthead-brand { min-width: 0; }
   .hero { grid-template-columns: 1fr; padding: 60px 24px 40px; gap: 40px; }
   .hero-visual { order: -1; }
   .split-section { grid-template-columns: 1fr; gap: 40px; padding: 60px 24px; }
@@ -1932,16 +1936,37 @@ footer strong { color: rgba(245,240,232,0.7); font-weight: 400; }
   .stat-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); padding: 20px 0; }
   .masthead { padding: 16px 24px; }
   .section { padding: 60px 24px; }
-  body { padding-top: 136px; }
+  body { padding-top: 152px; }
+}
+
+@media (max-width: 480px) { .hide-sm { display: none; } }
+
+@media (max-width: 700px) {
+  /* tabela técnica vira lista de cards (antes forçava 546px de largura) */
+  .spec-table, .spec-table tbody, .spec-table tr, .spec-table td { display: block; width: 100%; }
+  .spec-table thead { display: none; }
+  .spec-table tr { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+  .spec-table tr:last-child { border-bottom: none; }
+  .spec-table td { padding: 3px 0; border-bottom: none; overflow-wrap: anywhere; }
+  .spec-table td:first-child { width: 100%; font-size: 16px; }
+  .spec-table td:last-child { font-size: 13px; }
 }
 
 @media (max-width: 600px) {
+  .masthead { padding: 10px 16px; gap: 10px; }
+  .masthead-tag { font-size: 10px; letter-spacing: 1px; }
+  .masthead-name { font-size: 19px; }
+  .masthead-dev-btn { font-size: 12.5px; padding: 7px 10px; }
   .presets-showcase { grid-template-columns: 1fr; }
   .steps-grid { grid-template-columns: 1fr; }
   .noise-diagram { grid-template-columns: 1fr; }
   .hero h1 { font-size: 45.76px; }
   .masthead-cta { display: none; }
-  body { padding-top: 128px; }
+  body { padding-top: 124px; }
+}
+
+@media (max-width: 400px) {
+  .masthead-tag { display: none; }
 }
 </style>
 </head>
@@ -2000,7 +2025,7 @@ footer strong { color: rgba(245,240,232,0.7); font-weight: 400; }
     </div>
   </a>
   <div style="display:flex;align-items:center;gap:12px">
-    <a class="masthead-dev-btn" href="https://alexandretorres.com.br" target="_blank" rel="noopener">Página do Desenvolvedor ↗</a>
+    <a class="masthead-dev-btn" href="https://alexandretorres.com.br" target="_blank" rel="noopener"><span class="hide-sm">Página do </span>Desenvolvedor ↗</a>
     <a class="masthead-cta" href="https://alexandretorres.com.br/voicelab/app.html">↓ Acessar App</a>
   </div>
 </header>
@@ -2017,9 +2042,6 @@ footer strong { color: rgba(245,240,232,0.7); font-weight: 400; }
      <a class="btn-primary" href="https://alexandretorres.com.br/voicelab/" target="_blank">
   ⬇ &nbsp;Acessar Gratuitamente
 </a>
-      <a class="btn-ghost" href="#como-funciona">
-        Ver como funciona →
-      </a>
     </div>
     <div class="hero-meta reveal reveal-delay-4">
       <div class="hero-meta-item">🌐 <strong>100% no Navegador</strong></div>
