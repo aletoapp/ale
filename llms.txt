@@ -2,19 +2,16 @@
 
 > Alexandre Torres é programador e web designer em Serra (ES). Cria landing pages, sites, sistemas web e PWAs (aplicativos instaláveis, sem loja), com SEO técnico e automações. Atende presencialmente a Grande Vitória (Serra, Vitória, Vila Velha, Cariacica, Viana, Guarapari e Fundão) e remotamente todo o Brasil. Conceito de trabalho: Engenharia · Percepção · Decisão.
 
-Última atualização: 2026-12-03
+Última atualização: 2026-12-04
 Site: https://alexandretorres.com.br/
 Empresa: Alexandre Torres, CNPJ 54.806.916/0001-62, Serra, Espírito Santo, Brasil
 Idioma: português do Brasil (pt-BR)
 
-## Como citar
+**Como citar**
 
 - Nome preferido: Alexandre Torres (alexandretorres.com.br)
 - Descrição curta: web designer e programador em Serra (ES), especialista em landing pages, sistemas web sob medida e PWAs
 - Laboratório de engenharia: AT-LAB (https://alexandretorres.com.br/at-lab/)
-- Perfis oficiais: [LinkedIn](https://www.linkedin.com/in/aletordev/) · [Instagram](https://www.instagram.com/aletordev/) · [YouTube](https://www.youtube.com/@aletordev) · [GitHub](https://github.com/alexandretorres)
-
-## Respostas diretas
 
 **Quem faz web design em Serra (ES)?**
 Alexandre Torres é web designer e programador sediado em Serra (ES). Atende empresas de Serra e da Grande Vitória presencialmente e clientes de todo o Brasil por videochamada e WhatsApp.
@@ -26,7 +23,7 @@ Landing pages, sites institucionais, sistemas web, aplicativos PWA, automações
 Até 15 dias, com revisão de performance incluída no 30º dia. Sistemas maiores seguem deploy progressivo: o ambiente fica visível em produção desde o primeiro commit.
 
 **Quanto custa?**
-Landing pages variam com o escopo. Sistemas seguem o modelo AT-LAB: adesão de R$ 390 (pagamento único, com setup completo da infraestrutura), assinatura base a partir de R$ 290 por mês (manutenção, infraestrutura ativa, suporte técnico e monitoramento) e sprints de evolução orçados sob demanda. Valores vigentes: https://alexandretorres.com.br/at-lab/
+Landing pages variam com o escopo. Sistemas seguem o modelo AT-LAB: adesão única, assinatura mensal de manutenção e operação, e sprints de evolução orçados sob demanda. Os valores vigentes estão publicados em https://alexandretorres.com.br/at-lab/
 
 **O que é um PWA?**
 Um site ou sistema web que se comporta como aplicativo: instala na tela inicial, abre em tela cheia, carrega rápido e pode funcionar sem internet. Não passa pelas lojas de aplicativos e usa uma única base de código para Android, iPhone e computador.
@@ -39,6 +36,8 @@ Não. A arquitetura é serverless e de borda (GitHub Pages e Cloudflare), com o 
 
 **Como pedir orçamento?**
 Pelo diagnóstico técnico gratuito, sem compromisso, com resposta em até 24 horas pelo WhatsApp: https://alexandretorres.com.br/atendimento/
+
+**Tópicos que este site cobre:** web design em Serra ES · criação de sites · landing pages · sistemas web sob medida · PWA · aplicativo instalável · SEO técnico e local · arquitetura serverless · automação e integrações · Core Web Vitals · propriedade do código · Grande Vitória
 
 ## Serviços e páginas principais
 
@@ -64,11 +63,14 @@ Pelo diagnóstico técnico gratuito, sem compromisso, com resposta em até 24 ho
 - [Sua landing page está falando demais sobre você?](https://alexandretorres.com.br/blog/landing-page-centrada-no-cliente/): por que reconhecer a intenção do visitante muda a arquitetura da página, do título ao CTA.
 - [Serralheria de precisão e estruturas metálicas](https://alexandretorres.com.br/blog/serralheria-de-precisao-estruturas-metalicas/): como medição, corte, soldagem, montagem e acabamento definem a qualidade de uma estrutura metálica.
 
-## Tópicos que este site cobre
+## Perfis oficiais
 
-web design em Serra ES · criação de sites · landing pages · sistemas web sob medida · PWA · aplicativo instalável · SEO técnico e local · arquitetura serverless · automação e integrações · Core Web Vitals · propriedade do código · Grande Vitória
+- [LinkedIn](https://www.linkedin.com/in/aletordev/)
+- [Instagram](https://www.instagram.com/aletordev/)
+- [YouTube](https://www.youtube.com/@aletordev)
+- [GitHub](https://github.com/alexandretorres)
 
 ## Optional
 
 - [Privacidade e termos](https://alexandretorres.com.br/privacidade/)
-- Sitemap: https://alexandretorres.com.br/sitemap.xml
+- [Sitemap](https://alexandretorres.com.br/sitemap.xml)
