@@ -81,7 +81,7 @@
   [data-theme="light"] .tt-dot { transform: translateX(14px); }
 
   /* Hero */
-  #hero { padding: 7rem 1rem 8.5rem; }
+  #hero { padding: 7rem 1rem 3rem; }
   .hero-eyebrow { font-size: 0.74rem; letter-spacing: 0.16em; margin-bottom: 2.4rem; }
   .hl-1 { font-size: clamp(2.2rem, 10.5vw, 3.6rem); margin-bottom: 0.02em; }
   .hl-2 { font-size: clamp(3rem, 14vw, 5.5rem); margin-bottom: 0.06em; }
@@ -103,7 +103,15 @@
   .hero-diag-input::placeholder { font-size: 0.7rem; letter-spacing: 0; }
   .hero-scarcity, .hero-note { font-size: 0.82rem; line-height: 1.5; }
 
-  .hero-stats { grid-template-columns: 1fr; }
+  /* Stats entram no fluxo normal (antes sobrepunham o CTA por position:absolute) */
+  .hero-stats {
+    position: relative;
+    inset: auto;
+    transform: none;
+    width: 100%;
+    margin-top: 2.5rem;
+    grid-template-columns: 1fr;
+  }
   .hs-item,
   .hs-item:last-child {
     grid-column: auto;
