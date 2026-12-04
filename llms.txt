@@ -26,7 +26,7 @@ Landing pages, sites institucionais, sistemas web, aplicativos PWA, automações
 Até 15 dias, com revisão de performance incluída no 30º dia. Sistemas maiores seguem deploy progressivo: o ambiente fica visível em produção desde o primeiro commit.
 
 **Quanto custa?**
-Landing pages variam com o escopo. Sistemas seguem o modelo AT-LAB: adesão única, assinatura mensal de manutenção e operação, e sprints de evolução orçados sob demanda. Os valores vigentes estão publicados em https://alexandretorres.com.br/at-lab/
+Landing pages variam com o escopo. Sistemas seguem o modelo AT-LAB: adesão de R$ 390 (pagamento único, com setup completo da infraestrutura), assinatura base a partir de R$ 290 por mês (manutenção, infraestrutura ativa, suporte técnico e monitoramento) e sprints de evolução orçados sob demanda. Valores vigentes: https://alexandretorres.com.br/at-lab/
 
 **O que é um PWA?**
 Um site ou sistema web que se comporta como aplicativo: instala na tela inicial, abre em tela cheia, carrega rápido e pode funcionar sem internet. Não passa pelas lojas de aplicativos e usa uma única base de código para Android, iPhone e computador.
