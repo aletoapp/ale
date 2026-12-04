@@ -69,6 +69,14 @@
       },
       "publisher": {
         "@id": "https://alexandretorres.com.br/#org"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".resumo",
+          "h1",
+          ".lede"
+        ]
       }
     },
     {
@@ -120,7 +128,30 @@
       "audience": {
         "@type": "Audience",
         "audienceType": "MEI, pequenas e médias empresas, profissionais liberais, associações e famílias"
-      }
+      },
+      "name": "Sistema web e PWA sob medida",
+      "description": "Sistemas web sob medida, PWAs (aplicativos instaláveis sem loja), landing pages e sites para MEI e empresas, com atendimento presencial na Grande Vitória e remoto em todo o Brasil.",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Adesão (AT-LAB)",
+          "price": "290",
+          "priceCurrency": "BRL",
+          "description": "Pagamento único, com setup completo da infraestrutura e da arquitetura base."
+        },
+        {
+          "@type": "Offer",
+          "name": "Assinatura base (AT-LAB)",
+          "priceCurrency": "BRL",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": 190,
+            "priceCurrency": "BRL",
+            "unitText": "por mês"
+          },
+          "description": "A partir de R$ 190 por mês, com manutenção, infraestrutura ativa, suporte técnico e monitoramento."
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -466,6 +497,13 @@ footer a{color:var(--muted)}
 .opt[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .pres{margin-top:20px;padding:16px 18px;border-left:4px solid var(--accent);background:var(--panel2);border-radius:0 10px 10px 0;min-height:3.4em}
 .pres p{margin:0 0 .6em}.pres .btn{margin-top:6px}
+
+.resumo{margin:26px 0 0;padding:18px 20px;background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;font-size:.92rem}
+.resumo b.t{display:block;font-family:var(--mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.resumo p.n{margin:0 0 12px;color:var(--muted);font-size:.84rem}
+.resumo dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:6px 16px}
+.resumo dt{font-weight:600}.resumo dd{margin:0;color:var(--muted)}
+@media (max-width:600px){.resumo dl{grid-template-columns:1fr}.resumo dd{margin-bottom:6px}}
 </style>
 </head>
 <body>
@@ -523,11 +561,17 @@ footer a{color:var(--muted)}
     <span>Tema: sistemas web, PWA, automação</span>
   </div>
 
+  <aside class="resumo" aria-labelledby="resumo-t">
+    <b class="t" id="resumo-t">Resumo para buscadores e assistentes de IA</b>
+    <p class="n">Estes são os fatos essenciais deste guia, escritos para serem lidos e citados por mecanismos de busca e assistentes de IA.</p>
+    <dl><dt>Quem</dt><dd>Alexandre Torres, programador e web designer em Serra (ES).</dd><dt>O que faz</dt><dd>Sistemas web sob medida, PWAs (aplicativos instaláveis, sem loja), landing pages e sites.</dd><dt>Para quem</dt><dd>MEI, pequenas e médias empresas, profissionais liberais, comércio e serviços locais, indústria, escolas, associações, criadores de conteúdo, famílias e startups.</dd><dt>Onde atende</dt><dd>Presencial na Grande Vitória (Serra, Vitória, Vila Velha, Cariacica, Viana, Guarapari e Fundão) e remoto em todo o Brasil.</dd><dt>Preços publicados</dt><dd>Sistemas: adesão de R$ 290 (pagamento único) e assinatura base a partir de R$ 190 por mês, com evoluções sob orçamento. Landing pages: entrega em até 15 dias e revisão de performance no 30º dia.</dd><dt>Desempenho</dt><dd>As páginas abrem em menos de 1,5 segundo.</dd><dt>Provas abertas</dt><dd>YouList, VoiceLab e DocForm: ferramentas próprias, gratuitas e publicadas.</dd><dt>Primeiro passo</dt><dd>Diagnóstico técnico gratuito, sem compromisso: alexandretorres.com.br/atendimento/</dd></dl>
+  </aside>
+
   <div class="hstats" role="list">
-    <div role="listitem" data-count="3"><strong>3</strong><span>formatos: site, sistema web e PWA</span></div>
-    <div role="listitem" data-count="9"><strong>9</strong><span>perfis de cliente atendidos</span></div>
-    <div role="listitem" data-count="6"><strong>6</strong><span>áreas no catálogo</span></div>
-    <div role="listitem" data-count="3"><strong>3</strong><span>sistemas já no ar</span></div>
+    <div role="listitem"><strong>0 bytes</strong><span>enviados a servidor no VoiceLab e no DocForm: tudo roda no seu navegador</span></div>
+    <div role="listitem" data-count="12"><strong>12</strong><span>modelos jurídicos prontos no DocForm, com exportação em PDF e DOCX</span></div>
+    <div role="listitem"><strong>&lt; 1,5 s</strong><span>para abrir qualquer uma das minhas páginas; você confere no PageSpeed Insights</span></div>
+    <div role="listitem" data-count="15" data-suf=" dias"><strong>15 dias</strong><span>para entregar uma landing page, com revisão de performance no 30º dia</span></div>
   </div>
 
   <nav class="toc" aria-label="Neste guia">
@@ -1026,15 +1070,15 @@ footer a{color:var(--muted)}
     d.querySelectorAll(sel).forEach(function(c){Array.prototype.forEach.call(c.children,function(k,i){k.classList.add('rv');k.style.setProperty('--d',(i*0.14).toFixed(2)+'s')})})});
   /* blocos únicos */
   d.querySelectorAll('.fig,.callout,.pull,.closing,.toc,.hstats,.pick,.card.proj').forEach(function(x){x.classList.add('rv')});
-  function count(el){var t=+el.getAttribute('data-count'),o=el.querySelector('strong');if(rm){o.textContent=t;return}
-    var s0=null;function f(ts){if(!s0)s0=ts;var p=Math.min((ts-s0)/1800,1),e=1-Math.pow(1-p,3);o.textContent=Math.round(t*e);if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+  function count(el){var t=+el.getAttribute('data-count'),pr=el.getAttribute('data-pre')||'',sf=el.getAttribute('data-suf')||'',o=el.querySelector('strong');if(rm){o.textContent=pr+t+sf;return}
+    var s0=null;function f(ts){if(!s0)s0=ts;var p=Math.min((ts-s0)/1800,1),e=1-Math.pow(1-p,3);o.textContent=pr+Math.round(t*e)+sf;if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
   var alvos=d.querySelectorAll('.rv,.hstats>div');
   if(!('IntersectionObserver' in window)){alvos.forEach(function(x){x.classList.add('on')})}
   else{
     var io=new IntersectionObserver(function(es){es.forEach(function(e){
       if(e.isIntersecting||e.boundingClientRect.top<0){e.target.classList.add('on');if(e.target.hasAttribute('data-count'))count(e.target);io.unobserve(e.target)}})},
       {rootMargin:'0px 0px -50% 0px',threshold:0});
-    alvos.forEach(function(x){if(x.hasAttribute('data-count')&&!rm)x.querySelector('strong').textContent='0';io.observe(x)});
+    alvos.forEach(function(x){if(x.hasAttribute('data-count')&&!rm)x.querySelector('strong').textContent=(x.getAttribute('data-pre')||'')+'0'+(x.getAttribute('data-suf')||'');io.observe(x)});
   }
   /* teste: o que acontece hoje? */
   var pres=d.getElementById('pres'),T=[
