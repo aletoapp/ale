@@ -1,0 +1,10 @@
+# Raiz do projeto: use quando o domínio aponta para a RAIZ (ex.: public_html) e não para /public.
+# O ideal é apontar o DocumentRoot para /public. Este arquivo é um plano B seguro.
+Options -Indexes
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^(app|storage)(/|$) - [F,L]
+  RewriteRule ^\.env - [F,L]
+  RewriteCond %{REQUEST_URI} !^/public/
+  RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
