@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Razões do Corpo — A academia que mexe com você</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="description" content="Alguns chegam para emagrecer. Outros para ganhar força. Outros simplesmente porque decidiram voltar a cuidar de si. Seja qual for a sua razão, existe um caminho esperando por você.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2314102b'/%3E%3Cpath d='M15 50h18l6-26 12 50 10-38 6 14h18' stroke='%2300a651' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   RAZÕES DO CORPO — REDESIGN ELITE (v2 — revisado e ampliado)
+   Palette: roxo-tinta #14102B + verde-pulso #00A651 do logo
+   Type: DM Serif Display (display) + DM Sans (body)
+   ============================================================ */
+:root {
+  --ink:      #14102b;
+  --ink-60:   rgba(20,16,43,.60);
+  --ink-15:   rgba(20,16,43,.12);
+  --purple:   #3a1e8c;
+  --green:    #00a651;
+  --green-d:  #007d3c;
+  --paper:    #f6f4f0;
+  --white:    #ffffff;
+  --f-d:      'DM Serif Display', Georgia, serif;
+  --f-b:      'DM Sans', system-ui, sans-serif;
+  --r:        12px;
+  --w:        1160px;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:var(--f-b);background:var(--white);color:var(--ink);line-height:1.55;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;
+}
+input,textarea,select{-webkit-user-select:text;-moz-user-select:text;-ms-user-select:text;user-select:text;}
+img,svg{display:block;max-width:100%;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 32px;}
+section{padding:88px 0;}
+
+/* ── REVEAL AO ROLAR (novidade) ── */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease;}
+.reveal.is-visible{opacity:1;transform:translateY(0);}
+
+/* ── TYPE ── */
+.tag{
+  font-family:var(--f-b);font-size:13.2px;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--green);display:inline-flex;align-items:center;gap:8px;
+}
+.tag::before{content:"";display:inline-block;width:20px;height:1.5px;background:var(--green);}
+h2{font-family:var(--f-d);font-size:clamp(32px,3.6vw,50px);line-height:1.08;letter-spacing:-.01em;}
+h2 em{font-style:italic;color:var(--green);}
+.body-l{font-size:20.4px;color:#0F0F0F;line-height:1.65;font-weight:400;max-width:520px;}
+.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;margin-bottom:52px;}
+
+/* ── BUTTONS ── */
+.btn{
+  display:inline-flex;align-items:center;gap:9px;font-family:var(--f-b);font-size:16.2px;
+  font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:13px 26px;
+  border-radius:999px;border:1.5px solid transparent;cursor:pointer;transition:.22s ease;
+}
+.btn-primary{background:var(--ink);color:var(--white);}
+.btn-primary:hover{background:var(--purple);transform:translateY(-2px);}
+.btn-green{background:var(--green);color:var(--white);}
+.btn-green:hover{background:var(--green-d);transform:translateY(-2px);}
+.btn-forest{background:#004A32;}
+.btn-forest:hover{background:#00301f;}
+.btn-outline{background:transparent;border-color:var(--ink);color:var(--ink);}
+.btn-outline:hover{background:var(--ink);color:var(--white);}
+.btn-outline-w{background:transparent;border-color:rgba(255,255,255,.45);color:var(--white);}
+.btn-outline-w:hover{border-color:var(--white);}
+
+/* ── HEADER ── */
+header{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);
+  border-bottom:1px solid var(--ink-15);
+}
+.nav-row{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:16px;flex-wrap:nowrap;}
+.logo{font-family:var(--f-d);font-size:19px;letter-spacing:.01em;color:var(--ink);}
+.logo .g{color:var(--green);}
+nav.main{display:flex;align-items:center;gap:4px;}
+.nav-link{
+  padding:10px 14px;font-size:16.2px;font-weight:500;border-radius:8px;
+  transition:.18s;position:relative;display:flex;align-items:center;gap:5px;
+}
+.nav-link:hover{background:var(--paper);}
+.caret{width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);opacity:.5;margin-top:-3px;transition:.18s;}
+.has-mega:hover .caret, .has-mega.open .caret{transform:rotate(225deg);margin-top:3px;}
+.mega{
+  position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);
+  background:var(--white);border:1px solid var(--ink-15);border-radius:14px;
+  box-shadow:0 20px 40px -12px rgba(20,16,43,.18);padding:8px;min-width:200px;
+  opacity:0;visibility:hidden;transition:.18s ease;pointer-events:none;
+}
+.has-mega:hover .mega, .has-mega.open .mega{opacity:1;visibility:visible;pointer-events:auto;}
+.has-mega::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;}
+.mega a{display:block;padding:10px 14px;border-radius:8px;font-size:16.8px;font-weight:500;transition:.15s;}
+.mega a:hover{background:var(--paper);color:var(--purple);}
+.mega.wide{min-width:440px;columns:2;column-gap:4px;}
+.mega.wide a{break-inside:avoid;}
+.nav-actions{display:flex;align-items:center;gap:12px;flex-shrink:0;}
+.nav-actions .btn{padding:9px 18px;font-size:13.8px;letter-spacing:.03em;white-space:nowrap;}
+@media(max-width:400px){
+  .nav-actions .btn-green{padding:9px 14px;font-size:12.6px;}
+}
+
+/* ── HERO ── */
+.hero{
+  background:var(--ink);color:var(--white);
+  padding:100px 0 80px;position:relative;overflow:hidden;
+}
+.hero-grid{position:relative;display:grid;grid-template-columns:1fr 380px;gap:64px;align-items:center;}
+
+/* ── entradas suaves da Hero ── */
+@keyframes heroIn{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:translateY(0);}}
+.hero-eyebrow,.hero h1,.hero .body-l,.hero-cta,.hero-stats,.hero-card{
+  animation:heroIn .8s cubic-bezier(.22,.68,.35,1) both;
+}
+.hero-eyebrow{animation-delay:.05s;}
+.hero h1{animation-delay:.16s;}
+.hero .body-l{animation-delay:.28s;}
+.hero-cta{animation-delay:.4s;}
+.hero-stats{animation-delay:.52s;}
+.hero-card{animation-delay:.34s;}
+
+.hero-eyebrow{margin-bottom:20px;align-items:flex-start;}
+.hero-eyebrow::before,.hero-eyebrow::after{margin-top:9px;flex-shrink:0;}
+.hero h1{
+  font-family:var(--f-d);font-size:clamp(42px,5.5vw,72px);
+  line-height:1.03;letter-spacing:-.02em;color:var(--white);margin-bottom:22px;
+}
+.hero h1 em{font-style:italic;color:var(--green);}
+.hero .body-l{color:rgba(255,255,255,.62);max-width:480px;margin-bottom:34px;}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:52px;}
+.hero-cta .btn{padding:9px 18px;font-size:13px;letter-spacing:.03em;}
+.hero-stats{display:flex;gap:0;position:relative;padding-top:32px;}
+.hero-freq-line{position:absolute;top:0;left:0;width:100%;height:40px;transform:translateY(-50%);overflow:visible;opacity:0;animation:lineFadeIn 1s ease forwards 1.1s;}
+.hero-freq-line polyline{stroke-dasharray:90 1500;animation:scanLine 6.5s linear infinite;}
+@keyframes lineFadeIn{to{opacity:1;}}
+@keyframes scanLine{
+  0%{stroke-dashoffset:1500;}
+  100%{stroke-dashoffset:-90;}
+}
+
+/* ── SELO "AO VIVO" — pulso calmo e contínuo ── */
+.live-badge{
+  display:inline-flex;align-items:center;gap:9px;
+  background:rgba(0,166,81,.12);border:1px solid rgba(0,166,81,.35);
+  padding:7px 14px 7px 10px;border-radius:999px;
+  font-size:12.2px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  color:var(--green);margin-bottom:16px;
+  animation:heroIn .8s cubic-bezier(.22,.68,.35,1) both;
+}
+.pulse-dot{
+  position:relative;display:inline-block;width:7px;height:7px;border-radius:50%;
+  background:var(--green);flex-shrink:0;
+}
+.pulse-dot::after{
+  content:"";position:absolute;inset:-7px;border-radius:50%;
+  border:1.5px solid var(--green);opacity:.7;
+  animation:pulseRing 2.6s ease-out infinite;
+}
+@keyframes pulseRing{
+  0%{transform:scale(.5);opacity:.7;}
+  75%{transform:scale(2.1);opacity:0;}
+  100%{opacity:0;}
+}
+@media (prefers-reduced-motion: reduce){
+  .pulse-dot::after, .hero-freq-line polyline{animation:none;}
+}
+.hstat{flex:1;padding-right:28px;padding-left:28px;border-right:1px solid rgba(255,255,255,.1);}
+.hstat:last-child{padding-right:0;border-right:none;}
+.hstat:first-child{padding-left:0;}
+.hstat b{font-family:var(--f-d);font-size:32px;font-style:italic;color:var(--green);display:block;line-height:1;}
+.hstat span{font-size:13.8px;color:rgba(255,255,255,.45);text-transform:uppercase;letter-spacing:.08em;margin-top:5px;display:block;font-weight:500;}
+
+.hero-card{
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+  border-radius:18px;padding:28px;transition:.3s ease;
+}
+.hero-card:hover{border-color:rgba(0,166,81,.4);transform:translateY(-4px);}
+.hcard-badge{
+  display:inline-block;background:#004A32;color:var(--white);
+  font-size:12.6px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  padding:5px 11px;border-radius:999px;margin-bottom:20px;
+}
+.hero-card h3{font-family:var(--f-d);font-size:22px;color:var(--white);margin-bottom:10px;font-style:italic;}
+.hero-card p{font-size:16.8px;color:rgba(255,255,255,.55);margin-bottom:22px;line-height:1.6;}
+.hcard-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;}
+.hcard-item{
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);
+  border-radius:10px;padding:12px 14px;transition:.2s;
+}
+.hcard-item:hover{background:rgba(0,166,81,.1);border-color:rgba(0,166,81,.3);}
+.hcard-item .label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.35);margin-bottom:3px;}
+.hcard-item .val{font-size:15.6px;font-weight:500;color:rgba(255,255,255,.75);}
+
+/* ── ATIVIDADES ── */
+#atividades{background:var(--paper);}
+.activities-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
+.act-card{
+  position:relative;background:var(--white);border:1px solid var(--ink-15);border-radius:16px;
+  padding:26px 22px 24px;overflow:hidden;isolation:isolate;display:block;
+  transition:transform .3s cubic-bezier(.22,.68,.35,1), box-shadow .3s ease, border-color .3s ease;
+}
+.act-card::before{
+  content:"";position:absolute;inset:0;z-index:-1;opacity:0;
+  background:linear-gradient(150deg, var(--ink) 0%, var(--purple) 120%);
+  transition:opacity .35s ease;
+}
+.act-card:hover{
+  transform:translateY(-6px);
+  border-color:transparent;
+  box-shadow:0 26px 44px -18px rgba(20,16,43,.32);
+}
+.act-card:hover::before{opacity:1;}
+.act-card:hover .act-desc{color:rgba(255,255,255,.55);}
+.act-card:hover .act-name{color:var(--white);}
+.act-card:hover .act-arrow{opacity:1;transform:translateX(0);color:var(--green);}
+.act-icon{
+  width:44px;height:44px;border-radius:50%;
+  background:var(--green);color:var(--white);
+  display:flex;align-items:center;justify-content:center;
+  font-family:var(--f-d);font-style:italic;font-weight:400;font-size:19px;
+  margin-bottom:22px;transition:.3s ease;
+  box-shadow:0 8px 18px -8px rgba(0,166,81,.55);
+}
+.act-card:hover .act-icon{background:var(--white);color:var(--ink);box-shadow:0 8px 18px -8px rgba(0,0,0,.35);}
+.act-name{font-family:var(--f-d);font-size:20px;font-style:italic;margin-bottom:8px;line-height:1.1;transition:.2s;}
+.act-desc{font-size:15px;color:#4a4a55;line-height:1.55;transition:.2s;margin-bottom:16px;}
+.act-arrow{
+  display:inline-flex;align-items:center;gap:6px;font-size:12.6px;font-weight:700;
+  color:var(--green);opacity:0;transform:translateX(-6px);transition:.3s ease;
+  text-transform:uppercase;letter-spacing:.05em;
+}
+
+/* ── CARD PISCINA — destaque azul com ondas animadas ── */
+.act-card-piscina{
+  --blue:#0077c2; --blue-d:#005a94; --blue-l:#5bc2ff;
+  background:linear-gradient(180deg,#eaf6ff 0%,#dcf0ff 100%);
+  overflow:hidden;
+}
+.act-card-piscina::before{content:none;}
+.act-card-piscina .act-icon{background:var(--blue-d);box-shadow:0 8px 18px -8px rgba(0,90,148,.55);}
+.act-card-piscina .wave-bg{
+  position:absolute;left:0;right:0;bottom:0;width:100%;height:70px;
+  opacity:.55;pointer-events:none;
+}
+.act-card-piscina .wave-bg path{animation:waveMove 7s linear infinite;}
+.act-card-piscina .wave-bg .w2{animation-duration:11s;animation-direction:reverse;opacity:.6;}
+.act-card-piscina .wave-bg .w3{animation-duration:15s;opacity:.4;}
+@keyframes waveMove{
+  0%{transform:translateX(0);}
+  100%{transform:translateX(-50%);}
+}
+.act-card-piscina .act-name{color:var(--blue-d);position:relative;z-index:1;}
+.act-card-piscina .act-desc{color:#0a4a72;position:relative;z-index:1;font-weight:500;}
+.act-card-piscina .act-arrow{color:var(--blue-d);}
+.act-card-piscina:hover{background:var(--blue);box-shadow:0 26px 44px -18px rgba(0,90,148,.4);}
+.act-card-piscina:hover .wave-bg{opacity:.85;}
+.act-card-piscina:hover .act-desc{color:rgba(255,255,255,.8);}
+.act-card-piscina:hover .act-name{color:var(--white);}
+.act-card-piscina:hover .act-icon{background:var(--white);color:var(--blue-d);box-shadow:0 8px 18px -8px rgba(0,0,0,.3);}
+.act-card-piscina:hover .act-arrow{color:var(--white);}
+
+/* ── VÍDEOS ── */
+.video-band{background:var(--ink);color:var(--white);}
+.video-band .body-l{color:rgba(255,255,255,.5);}
+.video-band h2{color:var(--white);}
+.video-band h2 em{color:var(--green);}
+.video-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:4px;}
+.video-card{
+  aspect-ratio:3/4;border-radius:14px;overflow:hidden;
+  background:linear-gradient(155deg, rgba(0,166,81,.16), rgba(255,255,255,.03));
+  border:1px solid rgba(255,255,255,.08);
+  display:flex;align-items:flex-end;padding:18px;position:relative;cursor:pointer;
+  transition:.22s;
+}
+.video-card:hover{border-color:rgba(255,255,255,.2);transform:translateY(-4px);}
+.video-card::after{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(0deg,rgba(0,0,0,.7) 0%,transparent 50%);
+}
+.play-btn{
+  position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(255,255,255,.4);
+  display:flex;align-items:center;justify-content:center;transition:.2s;
+}
+.play-btn svg{width:14px;height:14px;fill:var(--white);margin-left:3px;}
+.video-card:hover .play-btn{border-color:var(--green);background:rgba(0,166,81,.2);}
+.vc-label{position:relative;z-index:1;font-size:15.6px;font-weight:600;letter-spacing:.01em;}
+.video-card.has-thumb{background-size:cover;background-position:center;}
+.video-card.is-soon{cursor:default;}
+.video-card.is-soon:hover{transform:none;border-color:rgba(255,255,255,.08);}
+.video-card.is-soon .play-btn{border-color:rgba(255,255,255,.16);}
+.video-card.is-soon .play-btn svg{fill:rgba(255,255,255,.35);}
+.video-card.is-soon .vc-label{color:rgba(255,255,255,.5);}
+.soon-badge{
+  position:absolute;top:12px;right:12px;z-index:1;
+  background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.65);
+  font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.07em;
+  padding:4px 9px;border-radius:999px;
+}
+
+/* ── IMC ── */
+.imc-section{background:var(--white);}
+.imc-box{
+  display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ink-15);
+  border-radius:18px;overflow:hidden;box-shadow:0 24px 48px -20px rgba(20,16,43,.12);
+}
+.imc-form{padding:48px;}
+.imc-form h3{font-family:var(--f-d);font-size:26px;font-style:italic;margin-bottom:8px;}
+.imc-form .body-l{font-size:18px;margin-bottom:28px;}
+.field{margin-bottom:18px;}
+.field label{display:block;font-size:13.2px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--ink-60);margin-bottom:7px;}
+.field input{
+  width:100%;padding:13px 16px;border-radius:10px;border:1.5px solid var(--ink-15);
+  font-family:var(--f-b);font-size:19.2px;font-weight:500;background:var(--paper);color:var(--ink);
+  transition:.18s;
+}
+.field input:focus{outline:none;border-color:var(--purple);}
+.field.error input{border-color:#d23a3a;}
+.field .err-msg{font-size:14.4px;color:#d23a3a;margin-top:6px;display:none;font-weight:500;}
+.field.error .err-msg{display:block;}
+.imc-form .btn{width:100%;justify-content:center;margin-top:8px;}
+.imc-result{background:var(--ink);padding:48px;display:flex;flex-direction:column;justify-content:center;position:relative;}
+.imc-value{font-family:var(--f-d);font-size:clamp(44px,9vw,80px);font-style:italic;color:var(--white);line-height:1;transition:.3s;}
+.imc-value .sub{font-family:var(--f-b);font-size:15.6px;font-style:normal;color:rgba(255,255,255,.4);display:block;margin-top:6px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;}
+.imc-badge{display:inline-block;margin-top:18px;padding:7px 14px;border-radius:999px;background:#004A32;color:var(--white);font-size:14.4px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;transition:.3s;}
+.imc-badge.warn{background:#d29b00;}
+.imc-badge.alert{background:#d23a3a;}
+.imc-note{margin-top:20px;font-size:16.2px;color:rgba(255,255,255,.45);max-width:340px;line-height:1.6;}
+
+/* ── IMC — widget (design fornecido pelo cliente, escopado em .imc-widget
+   para não vazar regras globais tipo "h2" e "body" para o resto do site) ── */
+.imc-widget{
+  --bg-color: #0f172a;
+  --card-bg: #1e293b;
+  --accent-green: #00e676;
+  --accent-yellow: #ffd600;
+  --accent-orange: #ff9100;
+  --accent-red: #ff5252;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --neutral-gray: #475569;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+}
+.imc-widget .lp-container-split{
+  display:grid;grid-template-columns:28% 1fr;background:var(--card-bg);
+  border-radius:24px;box-shadow:0 20px 45px rgba(0,0,0,0.4);width:100%;
+  border:1px solid rgba(255,255,255,0.03);overflow:hidden;
+}
+.imc-widget .coluna-info{
+  background:rgba(255,255,255,0.01);border-right:1px solid rgba(255,255,255,0.05);
+  padding:35px;display:flex;flex-direction:column;justify-content:center;
+  align-items:center;text-align:center;
+}
+.imc-widget .coluna-info h3{margin:0 0 15px 0;font-size:1.4rem;color:var(--accent-green);letter-spacing:-0.5px;}
+.imc-widget .coluna-info p{margin:0;font-size:0.9rem;color:var(--text-muted);line-height:1.6;}
+.imc-widget .lp-card{padding:40px;text-align:center;color:var(--text-main);}
+.imc-widget .lp-card h2{margin:0 0 8px 0;font-size:1.8rem;letter-spacing:-0.5px;color:var(--text-main);font-family:'Segoe UI', Roboto, sans-serif;}
+.imc-widget .headline{color:var(--text-muted);font-size:0.95rem;margin-bottom:30px;}
+.imc-widget .input-group{display:flex;gap:15px;margin-bottom:25px;}
+.imc-widget .input-field{flex:1;text-align:left;}
+.imc-widget .input-field label{display:block;font-size:0.8rem;color:var(--text-muted);text-transform:uppercase;margin-bottom:8px;letter-spacing:0.5px;}
+.imc-widget .input-field input{
+  width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);
+  padding:12px 16px;border-radius:10px;color:#fff;font-size:1.1rem;box-sizing:border-box;
+  outline:none;transition:border-color 0.2s;font-family:inherit;
+}
+.imc-widget .input-field input:focus{border-color:var(--accent-green);}
+.imc-widget .input-field input:invalid{border-color:var(--accent-red);}
+.imc-widget .resultado-wrapper{margin-top:25px;}
+.imc-widget .score-display{font-size:2.5rem;font-weight:800;color:var(--text-main);margin-bottom:25px;}
+.imc-widget .barra-container{position:relative;margin-bottom:30px;padding-top:15px;}
+.imc-widget .barra-trilho{display:flex;height:12px;border-radius:6px;background:var(--neutral-gray);transition:background 0.3s ease;}
+.imc-widget .zona{width:25%;height:100%;position:relative;background-color:transparent;transition:background-color 0.3s ease;}
+.imc-widget .barra-ativa .z-recup{background-color:var(--accent-yellow);border-radius:6px 0 0 6px;}
+.imc-widget .barra-ativa .z-atleta{background-color:var(--accent-green);}
+.imc-widget .barra-ativa .z-carga{background-color:var(--accent-orange);}
+.imc-widget .barra-ativa .z-ajuste{background-color:var(--accent-red);border-radius:0 6px 6px 0;}
+.imc-widget .marcador-alvo{
+  position:absolute;top:-7px;left:50%;transform:translateX(-50%);width:22px;height:22px;
+  background-color:var(--bg-color);border:4px solid var(--neutral-gray);border-radius:50%;z-index:10;
+  opacity:0;transition:left 0.5s cubic-bezier(0.175,0.885,0.32,1.275),opacity 0.3s ease,border-color 0.3s ease;
+}
+.imc-widget .cta-box{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.08);padding:22px;border-radius:14px;text-align:left;margin-top:25px;}
+.imc-widget .cta-box h4{margin:0 0 8px 0;font-size:1.1rem;transition:color 0.3s ease;}
+.imc-widget .cta-box p{margin:0 0 18px 0;font-size:0.9rem;color:#cbd5e1;line-height:1.5;transition:color 0.3s ease;}
+.imc-widget .btn-conversao{
+  display:inline-block;width:100%;background:var(--neutral-gray);color:var(--text-muted);
+  font-weight:700;text-decoration:none;padding:14px;border-radius:10px;font-size:0.95rem;
+  text-transform:uppercase;letter-spacing:0.5px;box-sizing:border-box;text-align:center;
+  pointer-events:none;transition:background-color 0.3s,color 0.3s,transform 0.2s,box-shadow 0.2s;
+}
+.imc-widget .btn-conversao.ativo{background:var(--accent-green);color:#000;pointer-events:auto;box-shadow:0 4px 15px rgba(0,230,118,0.3);}
+.imc-widget .btn-conversao.ativo:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(0,230,118,0.5);}
+.imc-widget .btn-conversao:focus-visible{outline:2px solid var(--accent-green);outline-offset:2px;}
+@media (max-width:768px){
+  .imc-widget .lp-container-split{grid-template-columns:1fr;}
+  .imc-widget .coluna-info{border-right:none;border-bottom:1px solid rgba(255,255,255,0.05);padding:30px 20px;}
+}
+
+/* ── FAQ (tema escuro, mesmo tom das demais seções — --ink) ── */
+.faq-section{
+  background:var(--ink);
+  position:relative;overflow:hidden;
+}
+.faq-section::before{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(600px 300px at 85% 0%, rgba(0,166,81,.12), transparent 70%);
+  pointer-events:none;
+}
+.faq-section .wrap{position:relative;}
+.faq-section .tag{color:var(--green);}
+.faq-section .tag::before{background:var(--green);}
+.faq-section h2{color:var(--white);}
+.faq-section h2 em{color:var(--green);}
+.faq-section .body-l{color:rgba(255,255,255,.6);}
+.faq-list{max-width:820px;margin:0 auto;}
+.faq-item{border-bottom:1px solid rgba(255,255,255,.16);}
+.faq-item:first-child{border-top:1px solid rgba(255,255,255,.16);}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;
+  background:none;border:none;text-align:left;padding:26px 4px;cursor:pointer;
+  font-family:var(--f-b);font-size:18px;font-weight:600;color:var(--white);line-height:1.4;
+}
+.faq-q:hover{color:var(--green);}
+.faq-plus{
+  width:28px;height:28px;border-radius:50%;border:1.5px solid rgba(255,255,255,.3);flex-shrink:0;
+  position:relative;transition:.25s ease;
+}
+.faq-plus::before,.faq-plus::after{content:"";position:absolute;background:var(--white);transition:.25s ease;}
+.faq-plus::before{top:50%;left:7px;right:7px;height:1.5px;transform:translateY(-50%);}
+.faq-plus::after{left:50%;top:7px;bottom:7px;width:1.5px;transform:translateX(-50%);}
+.faq-item.open .faq-q{color:var(--green);}
+.faq-item.open .faq-plus{border-color:var(--green);background:var(--green);transform:rotate(180deg);}
+.faq-item.open .faq-plus::before,.faq-item.open .faq-plus::after{background:var(--white);}
+.faq-item.open .faq-plus::after{opacity:0;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .38s ease;}
+.faq-a p{padding:0 40px 26px 4px;font-size:16.2px;color:rgba(255,255,255,.62);line-height:1.65;}
+.faq-item.open .faq-a{max-height:420px;}
+
+/* ── STRIP ── */
+.strip{border-top:1px solid var(--ink-15);border-bottom:1px solid var(--ink-15);padding:32px 0;}
+.strip .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:24px;}
+.strip-label{font-size:13.2px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;color:var(--ink-60);flex-shrink:0;}
+.strip-carousel{
+  flex:1;min-width:200px;overflow:hidden;position:relative;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);
+}
+.strip-track{display:flex;gap:48px;width:max-content;opacity:.55;animation:stripScroll 16s linear infinite;}
+.strip-carousel:hover .strip-track{animation-play-state:paused;}
+.strip-track span{font-family:var(--f-d);font-size:15px;font-style:italic;white-space:nowrap;flex-shrink:0;}
+@keyframes stripScroll{
+  0%{transform:translateX(0);}
+  100%{transform:translateX(-50%);}
+}
+@media(prefers-reduced-motion: reduce){.strip-track{animation:none;}}
+
+/* ── CTA FINAL ── */
+.cta-final{background:var(--ink);color:var(--white);text-align:center;padding:100px 0;}
+.cta-final .tag{justify-content:center;color:rgba(255,255,255,.4);}
+.cta-final .tag::before{background:rgba(255,255,255,.3);}
+.cta-final .tag::after{content:"";display:inline-block;width:20px;height:1.5px;background:rgba(255,255,255,.3);}
+.cta-final h2{color:var(--white);margin:18px auto 16px;max-width:600px;}
+.cta-final h2 em{color:var(--green);}
+.cta-final .body-l{color:rgba(255,255,255,.5);margin:0 auto 36px;text-align:center;}
+.cta-btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;}
+.green-rule{width:40px;height:2px;background:var(--green);margin:0 auto 32px;}
+
+/* ── FOOTER ── */
+footer{background:#0d0a1e;color:rgba(255,255,255,.55);padding:64px 0 28px;}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:40px;margin-bottom:52px;}
+.foot-logo{font-family:var(--f-d);font-size:20px;font-style:italic;color:var(--white);margin-bottom:12px;}
+.foot-logo .g{color:var(--green);}
+footer p{font-size:16.8px;color:rgba(255,255,255,.38);max-width:280px;line-height:1.6;}
+.foot-col h5{font-size:10.5px;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.3);margin-bottom:16px;font-weight:700;}
+.foot-col a{display:block;font-size:16.8px;color:rgba(255,255,255,.6);margin-bottom:10px;transition:.15s;}
+.foot-col a:hover{color:var(--green);}
+.social-row{display:flex;gap:12px;margin-top:20px;}
+.social-row a{width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.14);display:flex;align-items:center;justify-content:center;transition:.18s;flex-shrink:0;}
+.social-row a:hover{border-color:var(--green);background:rgba(0,166,81,.15);}
+.social-row svg{width:21px;height:21px;fill:rgba(255,255,255,.7);}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14.4px;color:rgba(255,255,255,.3);}
+.foot-bottom a{color:rgba(255,255,255,.4);font-weight:600;transition:.15s;}
+.foot-bottom a:hover{color:var(--green);}
+
+/* ── BOTÃO WHATSAPP FLUTUANTE (novidade) ── */
+.wa-float{
+  position:fixed;right:22px;bottom:22px;z-index:200;
+  width:58px;height:58px;border-radius:50%;background:var(--green);
+  display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px -8px rgba(0,166,81,.55);
+  transition:.22s ease;
+}
+.wa-float:hover{transform:translateY(-3px) scale(1.05);background:var(--green-d);}
+.wa-float svg{width:27px;height:27px;fill:var(--white);}
+
+/* ── BOTÃO VOLTAR AO TOPO (novidade) ── */
+.top-btn{
+  position:fixed;right:22px;bottom:90px;z-index:200;width:42px;height:42px;border-radius:50%;
+  background:var(--ink);border:1px solid rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;
+  opacity:0;visibility:hidden;transform:translateY(8px);transition:.25s ease;cursor:pointer;
+}
+.top-btn.show{opacity:1;visibility:visible;transform:translateY(0);}
+.top-btn svg{width:15px;height:15px;stroke:var(--white);}
+
+/* ── RÁDIO AO VIVO (player flutuante, sem modal) ── */
+.radio-float{
+  position:fixed;left:22px;bottom:22px;z-index:200;
+  display:flex;align-items:center;background:var(--ink);border-radius:999px;
+  box-shadow:0 12px 28px -8px rgba(20,16,43,.5);
+  border:1px solid rgba(255,255,255,.1);overflow:hidden;
+  transition:box-shadow .22s ease;
+}
+.radio-toggle{
+  width:58px;height:58px;border-radius:50%;background:var(--green);border:none;
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;
+  transition:.22s ease;
+}
+.radio-toggle:hover{background:var(--green-d);}
+.radio-toggle svg{width:20px;height:20px;fill:var(--white);}
+.radio-toggle .icon-pause{display:none;}
+.radio-float.playing .radio-toggle .icon-play{display:none;}
+.radio-float.playing .radio-toggle .icon-pause{display:block;}
+.radio-info{
+  max-width:0;opacity:0;overflow:hidden;white-space:nowrap;
+  transition:max-width .32s ease,opacity .28s ease,padding .32s ease;
+  padding:0;
+}
+.radio-float:hover .radio-info,.radio-float.playing .radio-info{
+  max-width:230px;opacity:1;padding:0 20px 0 2px;
+}
+.radio-info .rlabel{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.45);display:flex;align-items:center;gap:7px;}
+.radio-info .rname{font-family:var(--f-d);font-style:italic;font-size:15px;color:var(--white);margin-top:2px;white-space:nowrap;}
+@media(max-width:480px){
+  .radio-float{left:14px;bottom:14px;}
+  .wa-float{right:14px;bottom:14px;}
+  .top-btn{right:14px;bottom:82px;}
+}
+
+/* ── MODAIS (Horários / Trabalhe Conosco) ── */
+.modal-overlay{
+  display:none;position:fixed;inset:0;z-index:300;background:rgba(13,10,30,.62);
+  backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  align-items:center;justify-content:center;padding:24px;
+}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(-8px);}to{opacity:1;transform:translateY(0);}}
+.modal-overlay.open{display:flex;animation:fadeSlide .22s ease;}
+.modal-box{
+  background:var(--white);border-radius:20px;width:100%;max-width:560px;
+  max-height:88vh;overflow-y:auto;position:relative;padding:44px;
+  box-shadow:0 40px 80px -20px rgba(20,16,43,.45);
+}
+.modal-box.wide{max-width:760px;}
+.modal-close{
+  position:absolute;top:20px;right:20px;width:36px;height:36px;border-radius:50%;
+  border:1.5px solid var(--ink-15);background:none;display:flex;align-items:center;justify-content:center;
+  cursor:pointer;transition:.18s;
+}
+.modal-close:hover{background:var(--ink);border-color:var(--ink);}
+.modal-close:hover svg{stroke:var(--white);}
+.modal-close svg{width:14px;height:14px;stroke:var(--ink);transition:.18s;}
+.modal-tag{margin-bottom:10px;}
+.modal-box h3{font-family:var(--f-d);font-size:30px;font-style:italic;margin-bottom:8px;line-height:1.1;}
+.modal-box .body-l{font-size:16.8px;max-width:none;margin-bottom:28px;}
+
+/* ── MODAL DE VÍDEO (galeria) ── */
+.video-modal-overlay .modal-box{
+  max-width:380px;padding:14px;background:var(--ink);overflow:visible;
+}
+.video-modal-overlay .modal-close{
+  top:-16px;right:-16px;background:var(--white);border-color:var(--white);
+  box-shadow:0 8px 20px -6px rgba(0,0,0,.4);
+}
+.video-modal-overlay .modal-close:hover{background:var(--green);border-color:var(--green);}
+.video-frame{
+  position:relative;width:100%;aspect-ratio:9/16;border-radius:16px;overflow:hidden;background:#000;
+}
+.video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.video-modal-title{
+  font-family:var(--f-d);font-style:italic;color:var(--white);font-size:17px;
+  text-align:center;padding:14px 6px 4px;
+}
+
+/* horários */
+.sched-table{width:100%;border-collapse:collapse;font-size:14.4px;}
+.sched-table th,.sched-table td{padding:11px 10px;text-align:center;border-bottom:1px solid var(--ink-15);}
+.sched-table th{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-60);font-weight:700;}
+.sched-table td:first-child,.sched-table th:first-child{text-align:left;font-weight:600;}
+.sched-table tbody tr:hover{background:var(--paper);}
+.sched-note{margin-top:18px;font-size:13.8px;color:var(--ink-60);line-height:1.6;}
+
+/* trabalhe conosco form */
+.modal-box .field input,.modal-box .field select,.modal-box .field textarea{
+  width:100%;padding:13px 16px;border-radius:10px;border:1.5px solid var(--ink-15);
+  font-family:var(--f-b);font-size:16.2px;font-weight:500;background:var(--paper);color:var(--ink);
+  transition:.18s;
+}
+.modal-box .field textarea{resize:vertical;min-height:90px;}
+.modal-box .field input:focus,.modal-box .field select:focus,.modal-box .field textarea:focus{outline:none;border-color:var(--purple);}
+.form-success{display:none;text-align:center;padding:20px 0;}
+.form-success.show{display:block;}
+.form-success svg{width:46px;height:46px;stroke:var(--green);margin:0 auto 14px;}
+.form-success h4{font-family:var(--f-d);font-size:22px;font-style:italic;margin-bottom:8px;}
+.form-success p{color:var(--ink-60);font-size:15.6px;}
+
+/* ── TABLET (980px) ── */
+@media(max-width:980px){
+  nav.main,.nav-actions .btn-outline{display:none;}
+  section{padding:72px 0;}
+  .hero{padding:44px 0 64px;}
+  .hero-grid{grid-template-columns:1fr;gap:36px;}
+  .hero-card{max-width:460px;}
+  .activities-grid{grid-template-columns:repeat(2,1fr);}
+  .video-grid{grid-template-columns:repeat(2,1fr);}
+  .imc-box{grid-template-columns:1fr;}
+  .imc-result{order:-1;}
+  .foot-grid{grid-template-columns:1fr 1fr;gap:32px;}
+  .section-head{gap:24px;}
+}
+
+/* ── MOBILE GRANDE (720px) ── */
+@media(max-width:720px){
+  .wrap{padding:0 22px;}
+  .hero .body-l,.body-l{font-size:17px;max-width:none;}
+  .hero-stats{flex-wrap:wrap;row-gap:18px;padding-top:26px;}
+  .hero-freq-line{opacity:.75;}
+  .hstat{flex:1 1 45%;padding:0 16px 0 0;border-right:none;}
+  .hstat:nth-child(odd){padding-left:0;}
+  .hcard-grid{grid-template-columns:1fr 1fr;}
+  .imc-form,.imc-result{padding:32px 26px;}
+  .strip .wrap{flex-direction:column;align-items:flex-start;gap:18px;}
+  .strip-logos{gap:20px;}
+  .foot-bottom{flex-direction:column;align-items:flex-start;}
+}
+
+/* ── MOBILE PEQUENO (560px) ── */
+@media(max-width:560px){
+  section{padding:56px 0;}
+  .hero{padding:36px 0 52px;}
+  .hero h1{font-size:clamp(32px,9vw,42px);}
+  .hero-eyebrow{font-size:12px;}
+  .hero-cta{margin-bottom:38px;}
+  .hero-cta .btn{flex:1 1 auto;justify-content:center;}
+  h2{font-size:clamp(26px,7.5vw,34px);}
+  .section-head{margin-bottom:32px;}
+  .activities-grid{grid-template-columns:1fr;}
+  .act-card{padding:22px 20px 20px;}
+  .video-grid{grid-template-columns:1fr 1fr;gap:10px;}
+  .video-card{padding:14px;}
+  .vc-label{font-size:13.6px;}
+  .play-btn{width:38px;height:38px;}
+  .imc-box{border-radius:14px;}
+  .imc-form,.imc-result{padding:26px 20px;}
+  .imc-value{margin-top:4px;}
+  .imc-note{max-width:none;}
+  .foot-grid{grid-template-columns:1fr;gap:28px;}
+  .hstat{flex:1 1 100%;}
+  .wa-float{width:52px;height:52px;right:16px;bottom:16px;}
+  .top-btn{right:16px;bottom:78px;width:38px;height:38px;}
+  .modal-box{padding:26px 20px;border-radius:16px;}
+  .modal-box h3{font-size:24px;}
+  .sched-table{font-size:12.6px;}
+  .sched-table th,.sched-table td{padding:8px 5px;}
+  .cta-final{padding:72px 0;}
+  .cta-btns{flex-direction:column;width:100%;}
+  .cta-btns .btn{justify-content:center;}
+}
+
+/* ── MOBILE MUITO PEQUENO (380px) ── */
+@media(max-width:380px){
+  .wrap{padding:0 18px;}
+  .video-grid{grid-template-columns:1fr;}
+  .hcard-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:30px;}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap nav-row">
+    <a href="#hero" class="logo">Razões do <span class="g">Corpo</span></a>
+
+    <nav class="main">
+      <a href="https://www.razoesdocorpo.com/academia/convenios.html" class="nav-link">Convênios</a>
+
+      <div style="position:relative;" class="has-mega">
+        <a href="#atividades" class="nav-link">Atividades <i class="caret"></i></a>
+        <div class="mega wide">
+          <a href="https://www.razoesdocorpo.com/atividades/fitness.html">Fitness</a>
+          <a href="https://www.razoesdocorpo.com/atividades/musculacao.html">Musculação</a>
+          <a href="https://www.razoesdocorpo.com/atividades/pilates.html">Pilates</a>
+          <a href="https://www.razoesdocorpo.com/atividades/piscina.html">Piscina</a>
+          <a href="https://www.razoesdocorpo.com/atividades/ritmos.html">Ritmos</a>
+          <a href="https://www.razoesdocorpo.com/atividades/artes-marciais.html">Artes Marciais</a>
+          <a href="https://www.razoesdocorpo.com/atividades/fisioterapia.html">Fisioterapia</a>
+          <a href="https://www.razoesdocorpo.com/atividades/rc-personal.html">RC Personal</a>
+          <a href="#" onclick="openModal('modalHorarios');return false;">Quadro de Horários</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </div>
+
+      <a href="#galeria" class="nav-link">Galeria</a>
+      <a href="#imc" class="nav-link">IMC</a>
+    </nav>
+
+    <div class="nav-actions" id="navActions">
+      <a href="#" onclick="openModal('modalHorarios');return false;" class="btn btn-outline">Horários</a>
+      <a href="#contato" class="btn btn-green btn-forest">Matricule-se</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="live-badge"><span class="pulse-dot"></span>Unidades abertas agora</div>
+      <div class="tag hero-eyebrow" style="color:rgba(255,255,255,.45);">
+        Vitória · ES — Mais de 30 anos mexendo com a cidade
+      </div>
+      <h1>O corpo muda.<br>A <em>razão</em> é sua.</h1>
+      <p class="body-l">Alguns chegam para emagrecer. Outros para ganhar força. Outros simplesmente porque decidiram voltar a cuidar de si. Seja qual for a sua razão, existe um caminho esperando por você.</p>
+      <div class="hero-cta">
+        <a href="#contato" class="btn btn-green btn-forest">Conhecer uma unidade</a>
+        <a href="#atividades" class="btn btn-outline-w">Ver atividades</a>
+      </div>
+      <div class="hero-stats">
+        <svg class="hero-freq-line" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true">
+          <polyline points="0,20 60,20 80,20 95,15 110,20 125,20 145,20 155,34 165,4 175,28 185,20 205,20 225,14 245,20 260,20
+                     320,20 380,20 400,20 415,15 430,20 445,20 465,20 475,34 485,4 495,28 505,20 525,20 545,14 565,20 580,20
+                     640,20 700,20 720,20 735,15 750,20 765,20 785,20 795,34 805,4 815,28 825,20 845,20 865,14 885,20 900,20
+                     1000,20" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="1.5"/>
+        </svg>
+        <div class="hstat"><b id="cnt1">0</b><span>Modalidades</span></div>
+        <div class="hstat"><b id="cnt2">0</b><span>Anos de história</span></div>
+        <div class="hstat"><b>100%</b><span>Acompanhamento profissional</span></div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <span class="hcard-badge">RC Personal</span>
+      <h3>Treino sob medida, em qualquer unidade</h3>
+      <p>Avaliação física, plano individual e acompanhamento direto — para ir além da esteira.</p>
+      <div class="hcard-grid">
+        <div class="hcard-item"><div class="label">Convênios</div><div class="val">Empresas & planos parceiros</div></div>
+        <div class="hcard-item"><div class="label">Fisioterapia</div><div class="val">Reabilita e previne</div></div>
+        <div class="hcard-item"><div class="label">Piscina</div><div class="val">Hidro & natação</div></div>
+        <div class="hcard-item"><div class="label">Horários</div><div class="val">Manhã à noite, todo dia</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ATIVIDADES -->
+<section id="atividades">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="tag" style="margin-bottom:14px;">O que mexe com você</div>
+        <h2>Um corpo, <em>várias</em><br>formas de cuidar dele.</h2>
+      </div>
+      <p class="body-l">Cada modalidade resolve um objetivo real — perder peso, ganhar força, recuperar movimento ou simplesmente gostar do processo.</p>
+    </div>
+    <div class="activities-grid reveal">
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/fitness.html"><div class="act-icon">01</div><div class="act-name">Fitness</div><p class="act-desc">Aulas dinâmicas para queimar, fortalecer e nunca enjoar.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/musculacao.html"><div class="act-icon">02</div><div class="act-name">Musculação</div><p class="act-desc">Pesos livres e máquinas com supervisão constante.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/pilates.html"><div class="act-icon">03</div><div class="act-name">Pilates</div><p class="act-desc">Consciência corporal, postura e fortalecimento do centro.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card act-card-piscina" href="https://www.razoesdocorpo.com/atividades/piscina.html">
+        <svg class="wave-bg" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true">
+          <path class="w1" d="M0 20 C 12.5 10, 37.5 10, 50 20 S 87.5 30, 100 20 S 137.5 10, 150 20 S 187.5 30, 200 20 L 200 40 L 0 40 Z M200 20 C 212.5 10, 237.5 10, 250 20 S 287.5 30, 300 20 S 337.5 10, 350 20 S 387.5 30, 400 20 L 400 40 L 200 40 Z" fill="var(--blue)"/>
+          <path class="w2" d="M0 26 C 12.5 18, 37.5 18, 50 26 S 87.5 34, 100 26 S 137.5 18, 150 26 S 187.5 34, 200 26 L 200 40 L 0 40 Z M200 26 C 212.5 18, 237.5 18, 250 26 S 287.5 34, 300 26 S 337.5 18, 350 26 S 387.5 34, 400 26 L 400 40 L 200 40 Z" fill="var(--blue-l)"/>
+          <path class="w3" d="M0 32 C 12.5 26, 37.5 26, 50 32 S 87.5 38, 100 32 S 137.5 26, 150 32 S 187.5 38, 200 32 L 200 40 L 0 40 Z M200 32 C 212.5 26, 237.5 26, 250 32 S 287.5 38, 300 32 S 337.5 26, 350 32 S 387.5 38, 400 32 L 400 40 L 200 40 Z" fill="var(--white)"/>
+        </svg>
+        <div class="act-icon">04</div><div class="act-name">Piscina</div><p class="act-desc">Hidroginástica e natação para todas as idades e níveis.</p><span class="act-arrow">Explorar →</span>
+      </a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/ritmos.html"><div class="act-icon">05</div><div class="act-name">Ritmos</div><p class="act-desc">Dança, energia e suor — cada aula rende resultado.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/artes-marciais.html"><div class="act-icon">06</div><div class="act-name">Artes Marciais</div><p class="act-desc">Disciplina, defesa pessoal e condicionamento em um só treino.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/fisioterapia.html"><div class="act-icon">07</div><div class="act-name">Fisioterapia</div><p class="act-desc">Recuperação, prevenção de lesões e cuidado clínico integrado.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/rc-personal.html"><div class="act-icon">08</div><div class="act-name">RC Personal</div><p class="act-desc">Acompanhamento individual com planejamento exclusivo.</p><span class="act-arrow">Explorar →</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- VÍDEOS -->
+<section class="video-band" id="galeria">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="tag" style="color:var(--green);margin-bottom:14px;">Galeria de vídeos</div>
+        <h2>Veja o <em>movimento</em><br>antes de sentir.</h2>
+      </div>
+      <p class="body-l">Aulas, estrutura e bastidores — para conhecer a academia antes mesmo de pisar nela.</p>
+    </div>
+    <div class="video-grid reveal">
+      <div class="video-card has-thumb" style="background-image:url('1.jpg')" onclick="openVideoModal('QnK5fKgUaQ4','Tour pela unidade')">
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Tour pela unidade</span>
+      </div>
+      <div class="video-card has-thumb" style="background-image:url('2.jpg')" onclick="openVideoModal('bNlsBQxB3Yo','Aula de Ritmos')">
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Aula de Ritmos</span>
+      </div>
+      <div class="video-card has-thumb" style="background-image:url('3.jpg')" onclick="openVideoModal('BV2lVPR1lZY','Musculação na prática')">
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Musculação na prática</span>
+      </div>
+      <div class="video-card has-thumb" style="background-image:url('4.jpg')" onclick="openVideoModal('WD32QnG_it4','Piscina & Hidro')">
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Piscina & Hidro</span>
+      </div>
+      <div class="video-card is-soon" aria-disabled="true">
+        <span class="soon-badge">Em breve</span>
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Pilates</span>
+      </div>
+      <div class="video-card is-soon" aria-disabled="true">
+        <span class="soon-badge">Em breve</span>
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Artes Marciais</span>
+      </div>
+      <div class="video-card is-soon" aria-disabled="true">
+        <span class="soon-badge">Em breve</span>
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Fisioterapia</span>
+      </div>
+      <div class="video-card is-soon" aria-disabled="true">
+        <span class="soon-badge">Em breve</span>
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">RC Personal</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMC -->
+<section class="imc-section" id="imc">
+  <div class="wrap">
+    <div class="imc-widget reveal">
+      <div class="lp-container-split">
+
+        <!-- Coluna esquerda -->
+        <div class="coluna-info">
+          <h3>Por que medir o seu IMC?</h3>
+          <p>O Índice de Massa Corporal é o primeiro passo para mapear sua saúde biológica. Ele serve como o ponto de partida ideal para alinhar suas calorias diárias e definir se o seu foco atual deve ser o ganho de massa densa ou a queima eficiente de gordura.</p>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="lp-card">
+          <h2>Descubra seu Potencial Físico</h2>
+          <div class="headline">Insira seus dados para analisar sua composição basal.</div>
+
+          <div class="input-group">
+            <div class="input-field">
+              <label for="altura">Altura (m)</label>
+              <input type="number" id="altura" placeholder="Ex: 1.69" step="0.01" min="1.0" max="2.5" inputmode="decimal" autocomplete="off">
+            </div>
+            <div class="input-group" style="margin-bottom:0;flex:1;">
+              <div class="input-field">
+                <label for="peso">Peso (kg)</label>
+                <input type="number" id="peso" placeholder="Ex: 64" step="0.1" min="30" max="250" inputmode="decimal" autocomplete="off">
+              </div>
+            </div>
+          </div>
+
+          <div class="resultado-wrapper" id="resultado-bloco" role="status" aria-live="polite">
+            <div class="score-display">
+              <span id="imc-numero" style="color:var(--neutral-gray);">--.-</span> <span style="font-size:1rem;color:var(--text-muted);font-weight:400;">IMC</span>
+            </div>
+
+            <div class="barra-container">
+              <div class="marcador-alvo" id="ponteiro"></div>
+              <div class="barra-trilho" id="trilho">
+                <div class="zona z-recup"></div>
+                <div class="zona z-atleta"></div>
+                <div class="zona z-carga"></div>
+                <div class="zona z-ajuste"></div>
+              </div>
+            </div>
+
+            <div class="cta-box">
+              <h4 id="cta-titulo" style="color:var(--text-muted);">Aguardando dados...</h4>
+              <p id="cta-texto" style="color:var(--text-muted);">Aqui vou te dar o resultado e a análise do seu potencial estético assim que preencher sua altura e peso acima.</p>
+              <a href="https://wa.me/5527997571537" target="_blank" rel="noopener" class="btn-conversao" id="cta-botao" aria-disabled="true" tabindex="-1">Preencha os Campos</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="tag" style="margin-bottom:14px;">Perguntas frequentes</div>
+        <h2>Ainda com <em>dúvidas?</em><br>A gente responde.</h2>
+      </div>
+      <p class="body-l">As dúvidas mais comuns de quem está pensando em dar o primeiro passo — respondidas sem enrolação.</p>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Não tenho uma rotina fixa e meu tempo é curto. Vou acabar pagando e não indo?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>Na Razões do Corpo, seu plano não engessa sua semana. Com uma ampla grade de horários e modalidades que vão da musculação rápida a aulas dinâmicas de ritmos e pilates, você molda a academia ao seu dia — e não o contrário.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Tenho vergonha por estar fora de forma. Vou me sentir deslocado ou julgado?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>Nosso ambiente ignora o mito da "academia perfeita apenas para atletas". Nosso ecossistema acolhe desde quem busca reabilitação até quem está dando o primeiro passo. Aqui, cada um foca na própria evolução e nossos professores garantem que você se sinta seguro e respeitado.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Nunca treinei ou não sei usar os aparelhos. Vou ficar sem saber o que fazer?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>Absolutamente não. Você passará por uma orientação inicial direcionada aos seus limites e terá seu treino detalhado na palma da mão pelo nosso aplicativo, enquanto nossos instrutores circulam constantemente pela área para corrigir sua postura e te direcionar.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Já me matriculei em outras academias e desisti no primeiro mês. Por que seria diferente agora?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>As pessoas desistem porque a musculação isolada pode se tornar monótona. Nosso diferencial está na variedade: se estiver sem energia para aparelhos, você pode optar por piscina, pilates ou artes marciais. Variando os estímulos, o hábito se constrói naturalmente.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Sinto dores musculares, nas articulações ou na coluna. A academia não vai piorar minha situação?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>O exercício orientado é o principal remédio para dores crônicas. Temos o diferencial da integração direta com serviços de Fisioterapia e Pilates. Nossos profissionais adaptam os treinos para fortalecer exatamente o que seu corpo precisa para blindar as articulações.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Preciso me trancar em um plano anual longo logo de início para ter resultados?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>Não. Embora a continuidade traga melhores benefícios, oferecemos opções flexíveis para que você dê o primeiro passo sem travas burocráticas ou psicológicas. O mais importante é começar; a consistência será uma consequência natural do bem-estar que vai sentir.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP CONVÊNIOS -->
+<div class="strip">
+  <div class="wrap">
+    <span class="strip-label">Convênios & parceiros aceitos</span>
+    <div class="strip-carousel">
+      <div class="strip-track">
+        <span>Plano A</span><span>Plano B</span><span>Plano C</span><span>Plano D</span><span>Plano E</span>
+        <span>Plano A</span><span>Plano B</span><span>Plano C</span><span>Plano D</span><span>Plano E</span>
+      </div>
+    </div>
+    <a href="https://www.razoesdocorpo.com/academia/convenios.html" class="btn btn-outline">Ver todos os convênios</a>
+  </div>
+</div>
+
+<!-- CTA FINAL -->
+<section class="cta-final" id="contato">
+  <div class="wrap reveal">
+    <div class="tag" style="justify-content:center;color:rgba(255,255,255,.35);">Próximo passo</div>
+    <div class="green-rule" style="margin-top:16px;"></div>
+    <h2>Você não precisa esperar a segunda-feira.<br>Nem o próximo mês.<br><em>Basta dar o primeiro passo. Nós cuidamos do restante.</em></h2>
+    <p class="body-l" style="margin:18px auto 36px;text-align:center;">Fale com a equipe, conheça a estrutura e monte seu plano. Sem enrolação, sem letra miúda.</p>
+    <div class="cta-btns">
+      <a href="tel:+5527322315372" class="btn btn-green btn-forest">(27) 3223-1537</a>
+      <a href="#" onclick="openModal('modalTrabalhe');return false;" class="btn btn-outline-w">Trabalhe Conosco</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">Razões do <span class="g">Corpo</span></div>
+        <p>A academia que mexe com você. Várias unidades em Vitória/ES, um só padrão de cuidado.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3.1 0 4.1.1 1 .1 1.7.2 2.3.5.6.2 1.1.6 1.6 1.1.5.5.8.9 1.1 1.6.2.6.4 1.3.5 2.3.1 1 .1 1.4.1 4.1s0 3.1-.1 4.1c-.1 1-.2 1.7-.5 2.3-.2.6-.6 1.1-1.1 1.6-.5.5-.9.8-1.6 1.1-.6.2-1.3.4-2.3.5-1 .1-1.4.1-4.1.1s-3.1 0-4.1-.1c-1-.1-1.7-.2-2.3-.5-.6-.2-1.1-.6-1.6-1.1-.5-.5-.8-.9-1.1-1.6-.2-.6-.4-1.3-.5-2.3C2 15.1 2 14.7 2 12s0-3.1.1-4.1c.1-1 .2-1.7.5-2.3.2-.6.6-1.1 1.1-1.6.5-.5.9-.8 1.6-1.1.6-.2 1.3-.4 2.3-.5C8.9 2 9.3 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-8.4a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2s-.2-1.5-.8-2.1c-.8-.8-1.7-.8-2.1-.9C15.9 4 12 4 12 4s-3.9 0-6.7.2c-.4 0-1.3.1-2.1.9-.6.6-.8 2.1-.8 2.1S2 9 2 10.7v1.6c0 1.7.2 3.5.2 3.5s.2 1.5.8 2.1c.8.8 1.9.8 2.4.9 1.7.2 7.6.2 7.6.2s3.9 0 6.7-.2c.4 0 1.3-.1 2.1-.9.6-.6.8-2.1.8-2.1s.2-1.7.2-3.5v-1.6c0-1.7-.2-3.5-.2-3.5zM9.9 14.6V9l5.4 2.8-5.4 2.8z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>A Academia</h5>
+        <a href="https://www.razoesdocorpo.com/academia/convenios.html">Convênios</a>
+        <a href="#" onclick="openModal('modalTrabalhe');return false;">Trabalhe Conosco</a>
+      </div>
+      <div class="foot-col">
+        <h5>Atividades</h5>
+        <a href="https://www.razoesdocorpo.com/atividades/fitness.html">Fitness</a>
+        <a href="https://www.razoesdocorpo.com/atividades/musculacao.html">Musculação</a>
+        <a href="https://www.razoesdocorpo.com/atividades/pilates.html">Pilates</a>
+        <a href="https://www.razoesdocorpo.com/atividades/piscina.html">Piscina</a>
+        <a href="https://www.razoesdocorpo.com/atividades/ritmos.html">Ritmos</a>
+      </div>
+      <div class="foot-col">
+        <h5>Mais</h5>
+        <a href="https://www.razoesdocorpo.com/atividades/artes-marciais.html">Artes Marciais</a>
+        <a href="https://www.razoesdocorpo.com/atividades/fisioterapia.html">Fisioterapia</a>
+        <a href="https://www.razoesdocorpo.com/atividades/rc-personal.html">RC Personal</a>
+        <a href="#" onclick="openModal('modalHorarios');return false;">Quadro de Horários</a>
+        <a href="#imc">Calcule seu IMC</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Av. Marechal Campos, 67, Vitória/ES · (27) 3223-1537 / 99757-1537 · © Academia Razões do Corpo. Todos os direitos reservados.</span>
+      <a href="#">Política de Privacidade</a>
+    </div>
+  </div>
+</footer>
+
+<!-- RÁDIO AO VIVO (player embutido, sem modal) -->
+<div class="radio-float" id="radioFloat">
+  <button class="radio-toggle" id="radioToggle" aria-label="Ouvir a Rádio Razões do Corpo">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+  </button>
+  <div class="radio-info">
+    <span class="rlabel"><span class="pulse-dot"></span>Ao vivo</span>
+    <span class="rname">Rádio Razões do Corpo</span>
+  </div>
+  <audio id="radioAudio" preload="none" src="https://everest.radionanet.com/razoes"></audio>
+</div>
+
+<!-- WHATSAPP FLUTUANTE -->
+<a class="wa-float" href="https://wa.me/5527997571537" target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.1 4 4.2-1.1A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.5-.7-2.9-1.1-4.8-4-5-4.2-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.4.2.5.3.1.2.1.9-.1 1.5z"/></svg>
+</a>
+
+<!-- VOLTAR AO TOPO -->
+<button class="top-btn" id="topBtn" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<!-- MODAL: VÍDEO -->
+<div class="modal-overlay video-modal-overlay" id="modalVideo" onclick="if(event.target===this)closeVideoModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeVideoModal()" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="video-frame">
+      <iframe id="videoModalIframe" src="" title="Vídeo Razões do Corpo" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="video-modal-title" id="videoModalTitle"></div>
+  </div>
+</div>
+
+<!-- MODAL: HORÁRIOS -->
+<div class="modal-overlay" id="modalHorarios" onclick="if(event.target===this)closeModal('modalHorarios')">
+  <div class="modal-box wide">
+    <button class="modal-close" onclick="closeModal('modalHorarios')" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="tag modal-tag">Quadro de horários</div>
+    <h3>Tem horário pra <em style="font-style:italic;color:var(--green);">toda</em> rotina.</h3>
+    <p class="body-l">Confira os horários por modalidade. Podem variar por unidade — confirme com a recepção antes de ir.</p>
+    <div style="overflow-x:auto;">
+      <table class="sched-table">
+        <thead>
+          <tr><th>Modalidade</th><th>Seg–Sex</th><th>Sábado</th><th>Domingo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Musculação</td><td>06h–22h</td><td>08h–14h</td><td>Fechado</td></tr>
+          <tr><td>Fitness</td><td>06h30–21h</td><td>09h–12h</td><td>Fechado</td></tr>
+          <tr><td>Pilates</td><td>07h–20h</td><td>09h–12h</td><td>Fechado</td></tr>
+          <tr><td>Piscina</td><td>06h–21h</td><td>08h–13h</td><td>08h–12h</td></tr>
+          <tr><td>Ritmos</td><td>18h–21h</td><td>10h–12h</td><td>Fechado</td></tr>
+          <tr><td>Artes Marciais</td><td>17h–21h</td><td>09h–11h</td><td>Fechado</td></tr>
+          <tr><td>Fisioterapia</td><td>07h–19h</td><td>08h–12h</td><td>Fechado</td></tr>
+          <tr><td>RC Personal</td><td>06h–22h</td><td>08h–14h</td><td>Sob agenda</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sched-note">Horários de referência, sujeitos a alteração conforme a unidade. Para confirmar a grade da unidade mais próxima de você, fale com a recepção pelo WhatsApp.</p>
+  </div>
+</div>
+
+<!-- MODAL: TRABALHE CONOSCO -->
+<div class="modal-overlay" id="modalTrabalhe" onclick="if(event.target===this)closeModal('modalTrabalhe')">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modalTrabalhe')" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="tag modal-tag">Trabalhe conosco</div>
+    <h3>Quer fazer parte do <em style="font-style:italic;color:var(--green);">time</em>?</h3>
+    <p class="body-l">Deixe seus dados que nossa equipe entra em contato.</p>
+    <form id="formTrabalhe" onsubmit="return enviarTrabalhe(event)">
+      <div class="field">
+        <label for="tcNome">Nome completo</label>
+        <input type="text" id="tcNome" required placeholder="Seu nome">
+      </div>
+      <div class="field">
+        <label for="tcContato">Telefone ou e-mail</label>
+        <input type="text" id="tcContato" required placeholder="(27) 9 9999-9999">
+      </div>
+      <div class="field">
+        <label for="tcArea">Área de interesse</label>
+        <select id="tcArea">
+          <option>Recepção / Administrativo</option>
+          <option>Professor(a) — Fitness / Musculação</option>
+          <option>Professor(a) — Pilates</option>
+          <option>Professor(a) — Natação / Hidro</option>
+          <option>Professor(a) — Artes Marciais</option>
+          <option>Fisioterapia</option>
+          <option>RC Personal</option>
+          <option>Outra</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="tcMsg">Mensagem (opcional)</label>
+        <textarea id="tcMsg" placeholder="Conte um pouco da sua experiência"></textarea>
+      </div>
+      <button type="submit" class="btn btn-green" style="width:100%;justify-content:center;">Enviar candidatura</button>
+    </form>
+    <div class="form-success" id="tcSuccess">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <h4>Recebemos seu contato!</h4>
+      <p>Nossa equipe vai analisar e retornar em breve. Obrigado pelo interesse.</p>
+    </div>
+  </div>
+</div>
+
+
+<script>
+/* ── ALTURA REAL DO HEADER (evita menu mobile deslocado) ── */
+function syncHeaderHeight(){
+  const h = document.querySelector('header').offsetHeight;
+  document.documentElement.style.setProperty('--header-h', h + 'px');
+}
+syncHeaderHeight();
+window.addEventListener('resize', syncHeaderHeight);
+
+/* ── MEGA MENU NO TOQUE (tablet/mobile com hover ausente) ── */
+document.querySelectorAll('.has-mega > a').forEach(link => {
+  link.addEventListener('click', (e) => {
+    if (window.matchMedia('(hover: none)').matches) {
+      e.preventDefault();
+      link.parentElement.classList.toggle('open');
+    }
+  });
+});
+
+/* ── REVEAL AO ROLAR ── */
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('is-visible');
+      io.unobserve(entry.target);
+    }
+  });
+}, {threshold:.15});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+/* ── CONTADORES ANIMADOS NO HERO ── */
+function animateCount(el, target, suffix){
+  let cur = 0;
+  const step = Math.max(1, Math.round(target/40));
+  const t = setInterval(()=>{
+    cur += step;
+    if(cur >= target){ cur = target; clearInterval(t); }
+    el.textContent = cur + suffix;
+  }, 30);
+}
+animateCount(document.getElementById('cnt1'), 8, '+');
+animateCount(document.getElementById('cnt2'), 30, '+');
+
+/* ── VOLTAR AO TOPO ── */
+const topBtn = document.getElementById('topBtn');
+window.addEventListener('scroll', () => {
+  topBtn.classList.toggle('show', window.scrollY > 600);
+});
+topBtn.addEventListener('click', () => window.scrollTo({top:0, behavior:'smooth'}));
+
+/* ── MODAIS (Horários / Trabalhe Conosco) ── */
+function openModal(id){
+  const m = document.getElementById(id);
+  m.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+function closeModal(id){
+  document.getElementById(id).classList.remove('open');
+  document.body.style.overflow = '';
+  if(id === 'modalVideo'){
+    document.getElementById('videoModalIframe').src = '';
+  }
+}
+document.addEventListener('keydown', (e) => {
+  if(e.key === 'Escape'){
+    document.querySelectorAll('.modal-overlay.open').forEach(m => closeModal(m.id));
+  }
+});
+
+/* ── MODAL DE VÍDEO (galeria) ── */
+function openVideoModal(youtubeId, title){
+  document.getElementById('videoModalIframe').src = 'https://www.youtube.com/embed/' + youtubeId + '?autoplay=1&rel=0&playsinline=1';
+  document.getElementById('videoModalTitle').textContent = title || '';
+  openModal('modalVideo');
+}
+function closeVideoModal(){
+  closeModal('modalVideo');
+}
+function enviarTrabalhe(e){
+  e.preventDefault();
+  document.getElementById('formTrabalhe').style.display = 'none';
+  document.getElementById('tcSuccess').classList.add('show');
+  return false;
+}
+
+/* ── IMC (widget) ── */
+(function(){
+    const inputPeso = document.getElementById('peso');
+    const inputAltura = document.getElementById('altura');
+    const imcNumero = document.getElementById('imc-numero');
+    const ponteiro = document.getElementById('ponteiro');
+    const trilho = document.getElementById('trilho');
+    const ctaTitulo = document.getElementById('cta-titulo');
+    const ctaTexto = document.getElementById('cta-texto');
+    const ctaBotao = document.getElementById('cta-botao');
+
+    function calcularEAtualizar() {
+        const peso = parseFloat(inputPeso.value);
+        const altura = parseFloat(inputAltura.value);
+
+        if (!peso || !altura || altura <= 0 || !inputPeso.checkValidity() || !inputAltura.checkValidity()) {
+            imcNumero.innerText = "--.-";
+            imcNumero.style.color = "var(--neutral-gray)";
+            trilho.classList.remove('barra-ativa');
+            ponteiro.style.opacity = '0';
+            ponteiro.style.borderColor = 'var(--neutral-gray)';
+
+            ctaTitulo.style.color = 'var(--text-muted)';
+            ctaTitulo.innerText = "Aguardando dados...";
+            ctaTexto.style.color = 'var(--text-muted)';
+            ctaTexto.innerText = "Aqui vou te dar o resultado e a análise do seu potencial estético assim que preencher sua altura e peso acima.";
+
+            ctaBotao.classList.remove('ativo');
+            ctaBotao.innerText = "Preencha os Campos";
+            ctaBotao.setAttribute('aria-disabled', 'true');
+            ctaBotao.setAttribute('tabindex', '-1');
+            return;
+        }
+
+        imcNumero.style.color = "var(--text-main)";
+        trilho.classList.add('barra-ativa');
+        ponteiro.style.opacity = '1';
+        ponteiro.style.borderColor = 'var(--text-main)';
+        ctaTexto.style.color = '#cbd5e1';
+
+        const imc = peso / (altura * altura);
+        imcNumero.innerText = imc.toFixed(1);
+
+        let percentualPosicao = 0;
+
+        if (imc < 18.5) {
+            percentualPosicao = (imc / 18.5) * 25;
+            percentualPosicao = Math.max(5, percentualPosicao);
+
+            ctaTitulo.style.color = 'var(--accent-yellow)';
+            ctaTitulo.innerText = "Margem de Recuperação";
+            ctaTexto.innerText = "A balança indica que falta massa estrutural protetora. Sem energia suficiente, seu corpo queima músculos em vez de construir. Vamos criar um plano de superávit limpo para desenhar seu corpo com segurança.";
+            ctaBotao.innerText = "Montar Protocolo de Ganho";
+
+        } else if (imc >= 18.5 && imc <= 24.9) {
+            percentualPosicao = 25 + ((imc - 18.5) / (24.9 - 18.5)) * 25;
+
+            ctaTitulo.style.color = 'var(--accent-green)';
+            ctaTitulo.innerText = "Zona de Eficiência (Peso Ideal)";
+            ctaTexto.innerText = "Excelente! Seu peso bruto está perfeito. Porém, o IMC não vê espelho: você pode estar no peso ideal mas com taxa de gordura alta ou pouca definição (efeito falso-magro). O segredo agora é a RECOMPOSIÇÃO: trocar gordura por músculo denso.";
+            ctaBotao.innerText = "Definir Meu Físico";
+
+        } else if (imc > 24.9 && imc <= 29.9) {
+            percentualPosicao = 50 + ((imc - 24.9) / (29.9 - 24.9)) * 25;
+
+            ctaTitulo.style.color = 'var(--accent-orange)';
+            ctaTitulo.innerText = "Zona de Sobrecarga";
+            ctaTexto.innerText = "Seu corpo está trabalhando com carga extra. Grande parte desse peso pode ser retenção ou gordura que está desacelerando seu metabolismo. Ajustando os macronutrientes certos, transformamos esse cenário em pura energia para o treino.";
+            ctaBotao.innerText = "Iniciar Protocolo de Secagem";
+
+        } else {
+            percentualPosicao = 75 + ((imc - 29.9) / 15) * 25;
+            percentualPosicao = Math.min(95, percentualPosicao);
+
+            ctaTitulo.style.color = 'var(--accent-red)';
+            ctaTitulo.innerText = "Restauração Metabólica";
+            ctaTexto.innerText = "Seu organismo está gastando muita energia apenas para se manter inflamado. Vamos quebrar esse ciclo imediatamente com um protocolo focado em sensibilidade à insulina e preservação de força.";
+            ctaBotao.innerText = "Agendar Minha Transformação";
+        }
+
+        ponteiro.style.left = `${percentualPosicao}%`;
+        ctaBotao.className = 'btn-conversao ativo';
+        ctaBotao.setAttribute('aria-disabled', 'false');
+        ctaBotao.removeAttribute('tabindex');
+    }
+
+    inputPeso.addEventListener('input', calcularEAtualizar);
+    inputAltura.addEventListener('input', calcularEAtualizar);
+})();
+
+/* ── FAQ (acordeão) ── */
+function toggleFaq(btn){
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => { if (i !== item) i.classList.remove('open'); });
+  item.classList.toggle('open', !isOpen);
+}
+
+/* ── RÁDIO AO VIVO (play/pause, sem modal) ── */
+const radioFloat = document.getElementById('radioFloat');
+const radioToggle = document.getElementById('radioToggle');
+const radioAudio = document.getElementById('radioAudio');
+radioToggle.addEventListener('click', () => {
+  if (radioAudio.paused) {
+    radioAudio.play().catch(() => {});
+    radioFloat.classList.add('playing');
+  } else {
+    radioAudio.pause();
+    radioFloat.classList.remove('playing');
+  }
+});
+radioAudio.addEventListener('pause', () => radioFloat.classList.remove('playing'));
+radioAudio.addEventListener('playing', () => radioFloat.classList.add('playing'));
+
+/* ── DESATIVA NAVEGAÇÃO DE TODOS OS LINKS (efeitos de hover permanecem, pois são via CSS) ── */
+document.querySelectorAll('a[href]').forEach(function(a){
+  a.addEventListener('click', function(e){
+    e.preventDefault();
+  });
+});
+/* ── BLOQUEIA CÓPIA DE TEXTO ── */
+document.addEventListener('copy', function(e){ e.preventDefault(); });
+document.addEventListener('cut', function(e){ e.preventDefault(); });
+document.addEventListener('contextmenu', function(e){
+  if(!['INPUT','TEXTAREA'].includes(e.target.tagName)) e.preventDefault();
+});
+document.addEventListener('selectstart', function(e){
+  if(!['INPUT','TEXTAREA'].includes(e.target.tagName)) e.preventDefault();
+});
+</script>
+</body>
+</html>
