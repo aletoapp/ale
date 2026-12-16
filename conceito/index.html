@@ -133,6 +133,7 @@ header.pill .who{position:relative}header.pill .who[aria-current]::after{content
 
 <style>
 /* Hero: vídeo + checklist */
+.vm__stage{position:relative}.vm__err{position:absolute;inset:0;z-index:1;display:grid;place-content:center;gap:.4rem;margin:0;padding:1rem;text-align:center;color:#efece3;font:500 15px/1.4 var(--sans);background:rgba(0,0,0,.8)}.vm__err[hidden]{display:none}.vm__err a{color:#a9a6ff}
 @media (max-width:820px){.hx .panel{order:4;margin-top:1.6rem}.hx .actions{order:5}}
 .hx-copy .panel{margin-top:1.8rem;max-width:34rem;box-shadow:none}
 .hx .video{border-color:var(--line);box-shadow:0 28px 60px -28px rgba(22,23,31,.55);background:radial-gradient(circle at 50% 40%,rgba(140,137,255,.35),var(--inv-bg) 75%)}
@@ -319,7 +320,7 @@ body.vm-open{overflow:hidden}
 <div class="vm" id="vModal" role="dialog" aria-modal="true" aria-label="Vídeo" hidden>
 <div class="vm__bd" data-close></div>
 <div class="vm__box">
-<div class="vm__stage"><video id="vPlayer" playsinline preload="none" poster="/assets/img/poster-conceito.webp" data-src="/assets/video/3.mp4"></video></div>
+<div class="vm__stage"><p class="vm__err" id="vErr" hidden>Não consegui carregar o vídeo. <a href="/assets/video/3.mp4" target="_blank" rel="noopener">Abrir o arquivo direto</a> para testar.</p><video id="vPlayer" playsinline preload="none" poster="/assets/img/poster-conceito.webp" data-src="/assets/video/3.mp4"></video></div>
 <div class="vm__bar">
 <button type="button" class="vm__btn" id="vPlay" aria-label="Reproduzir"><svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg></button>
 <span class="vm__time" id="vCur">0:00</span>
@@ -396,5 +397,6 @@ else if(e.key==='Tab'){var fs=[pb,sk,cl],i=fs.indexOf(document.activeElement);
 if(e.shiftKey&&i<=0){e.preventDefault();cl.focus()}else if(!e.shiftKey&&(i===fs.length-1||i<0)){e.preventDefault();pb.focus()}}
 else if(e.key===' '&&document.activeElement!==pb&&document.activeElement!==cl){e.preventDefault();tg()}});
 })();</script>
+<script>(function(){var v=document.getElementById("vPlayer"),e=document.getElementById("vErr");if(!v||!e)return;v.addEventListener("error",function(){if(v.getAttribute("src"))e.hidden=false});v.addEventListener("loadeddata",function(){e.hidden=true})})();</script>
 </body>
 </html>
