@@ -131,6 +131,53 @@ header.pill .who{position:relative}header.pill .who[aria-current]::after{content
 .cta .kicker{--accent:var(--accent)}
 </style>
 
+<style>
+/* Hero: vídeo + checklist */
+@media (max-width:820px){.hx .panel{order:4;margin-top:1.6rem}.hx .actions{order:5}}
+.hx-copy .panel{margin-top:1.8rem;max-width:34rem;box-shadow:none}
+.hx .video{border-color:var(--line);box-shadow:0 28px 60px -28px rgba(22,23,31,.55);background:radial-gradient(circle at 50% 40%,rgba(140,137,255,.35),var(--inv-bg) 75%)}
+.hx .video .video__tag{text-shadow:0 1px 8px rgba(0,0,0,.5)}
+/* Vídeo do Contato: gatilho + modal */
+.video{all:unset;box-sizing:border-box;position:relative;align-self:center;display:block;width:100%;aspect-ratio:16/9;border:1px solid rgba(255,255,255,.22);border-radius:18px;overflow:hidden;cursor:pointer;background:radial-gradient(circle at 50% 40%,rgba(169,166,255,.22),rgba(255,255,255,.03) 70%);isolation:isolate}
+.video picture{display:contents}.video img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.9;transition:transform .5s ease,opacity .3s}
+.video::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,13,20,.1),rgba(12,13,20,.55))}
+.video__play{position:absolute;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;display:grid;place-items:center;border-radius:50%;background:rgba(12,13,20,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:transform .25s ease,background .25s}
+.video__play svg{width:100%;height:100%;fill:#fff;stroke:rgba(255,255,255,.7);stroke-width:1.5;stroke-linejoin:round}
+.video__play svg circle{fill:none}
+.video__tag{position:absolute;left:1rem;bottom:.9rem;font:500 14px var(--sans);color:#fff;letter-spacing:.01em}
+.video:hover img{transform:scale(1.03);opacity:1}
+.video:hover .video__play{transform:scale(1.08);background:var(--accent)}
+.video:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.vm{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;padding:max(1rem,env(safe-area-inset-top,0px)) 1rem max(1rem,env(safe-area-inset-bottom,0px));opacity:0;transition:opacity .25s ease}
+.vm[hidden]{display:none}
+.vm.on{opacity:1}
+.vm__bd{position:absolute;inset:0;background:rgba(8,9,14,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.vm__box{position:relative;width:min(100%,980px,calc((100vh - 8.5rem)*16/9));width:min(100%,980px,calc((100dvh - 8.5rem)*16/9));display:flex;flex-direction:column;background:#0c0d14;border:1px solid rgba(239,236,227,.16);border-radius:20px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55);transform:translateY(14px) scale(.98);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.vm.on .vm__box{transform:none}
+.vm__stage{background:#000;aspect-ratio:16/9}
+.vm__stage video{display:block;width:100%;height:100%;object-fit:contain;background:#000;cursor:pointer}
+.vm__bar{display:flex;align-items:center;gap:.75rem;padding:.7rem .9rem;background:#12131c;border-top:1px solid rgba(239,236,227,.12);color:#efece3;font:500 13px var(--sans)}
+.vm__btn{flex:none;width:40px;height:40px;display:grid;place-items:center;padding:0;border:0;border-radius:50%;background:#efece3;color:#0c0d14;cursor:pointer;transition:background .2s,color .2s}
+.vm__btn svg{width:20px;height:20px;fill:currentColor}
+.vm__btn:hover{background:var(--accent);color:#fff}
+.vm__btn .i-pause{display:none}
+.vm.playing .vm__btn .i-play{display:none}
+.vm.playing .vm__btn .i-pause{display:block}
+.vm__time{flex:none;min-width:2.6em;font-variant-numeric:tabular-nums;color:#b4b1a8;text-align:center}
+.vm__seek{flex:1;min-width:0;height:20px;margin:0;background:transparent;-webkit-appearance:none;appearance:none;cursor:pointer;--p:0%}
+.vm__seek::-webkit-slider-runnable-track{height:4px;border-radius:4px;background:linear-gradient(90deg,#a9a6ff var(--p),rgba(239,236,227,.22) var(--p))}
+.vm__seek::-moz-range-track{height:4px;border-radius:4px;background:rgba(239,236,227,.22)}
+.vm__seek::-moz-range-progress{height:4px;border-radius:4px;background:#a9a6ff}
+.vm__seek::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:14px;margin-top:-5px;border-radius:50%;background:#efece3;border:0}
+.vm__seek::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#efece3;border:0}
+.vm__close{flex:none;display:inline-flex;align-items:center;gap:.4rem;height:40px;padding:0 1rem;border:1px solid rgba(239,236,227,.3);border-radius:999px;background:transparent;color:#efece3;font:500 14px var(--sans);cursor:pointer;transition:background .2s,border-color .2s}
+.vm__close svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round}
+.vm__close:hover{background:var(--accent);border-color:var(--accent);color:#fff}
+.vm__btn:focus-visible,.vm__close:focus-visible,.vm__seek:focus-visible{outline:2px solid #a9a6ff;outline-offset:3px}
+body.vm-open{overflow:hidden}
+@media (max-width:560px){.vm{padding:.5rem}.vm__box{border-radius:14px}.vm__bar{gap:.5rem;padding:.6rem}.vm__time{min-width:0;font-size:12px}#vDur{display:none}.vm__close{padding:0 .8rem}}
+@media (prefers-reduced-motion:reduce){.vm,.vm__box,.video img,.video__play{transition:none}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol></svg>
