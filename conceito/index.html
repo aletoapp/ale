@@ -134,7 +134,9 @@ header.pill .who{position:relative}header.pill .who[aria-current]::after{content
 <style>
 /* Hero: vídeo + checklist */
 .vm__stage{position:relative}.vm__err{position:absolute;inset:0;z-index:1;display:grid;place-content:center;gap:.4rem;margin:0;padding:1rem;text-align:center;color:#efece3;font:500 15px/1.4 var(--sans);background:rgba(0,0,0,.8)}.vm__err[hidden]{display:none}.vm__err a{color:#a9a6ff}
-@media (max-width:820px){.hx .panel{order:4;margin-top:1.6rem}.hx .actions{order:5}}
+@media (max-width:820px){.hx .panel{order:4;margin-top:1.6rem}}
+.hx-side{align-self:center;min-width:0}.hx-side .actions{margin-top:1.4rem}
+@media (max-width:820px){.hx-side{order:3;margin-top:26px}.hx-side .video{margin:0}}
 .hx-copy .panel{margin-top:1.8rem;max-width:34rem;box-shadow:none}
 .hx .video{border-color:var(--line);box-shadow:0 28px 60px -28px rgba(22,23,31,.55);background:radial-gradient(circle at 50% 40%,rgba(140,137,255,.35),var(--inv-bg) 75%)}
 .hx .video .video__tag{text-shadow:0 1px 8px rgba(0,0,0,.5)}
@@ -214,9 +216,11 @@ body.vm-open{overflow:hidden}
 </ul>
 <p class="pnote">Falta uma peça. E ela não sai bem em foto.</p>
 </aside>
-<div class="actions"><a class="btn btn-solid" href="#alicerce">Ver o que acontece no porão <svg class="ar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn" href="#seo-aeo-geo">Entender SEO, AEO e GEO</a></div>
 </div>
+<div class="hx-side">
 <button type="button" class="video" id="vOpen" aria-haspopup="dialog" aria-label="Assistir ao vídeo"><picture><source type="image/avif" srcset="/assets/img/poster-conceito.avif"><img src="/assets/img/poster-conceito.webp" width="1120" height="630" alt="Alexandre Torres apontando para o checklist do conceito na tela do computador" decoding="async" fetchpriority="high"></picture><span class="video__play"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30"/><path d="M26 21l18 11-18 11z"/></svg></span><span class="video__tag">Assistir ao vídeo</span></button>
+<div class="actions"><a class="btn btn-solid" href="#construcao">O Conceito <svg class="ar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn" href="#processo">Entender SEO, AEO e GEO</a></div>
+</div>
 </div>
 </section>
 
