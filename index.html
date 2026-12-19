@@ -261,6 +261,33 @@ header.pill{color:var(--ink)}
 @media(max-width:520px){.mm summary{height:34px!important;padding:0 .8rem 0 .65rem!important;font-size:13.12px!important}}
 /* Marcador da página atual: só aparece sob o logo quando o menu de desktop está visível */
 @media(max-width:1060px){header.pill .who[aria-current]::after{display:none}}
+/* Seletor de idiomas: desktop = botão antes do orçamento · mobile = último item do menu */
+.lang{position:relative;display:block}
+.lang__btn{display:inline-flex;align-items:center;gap:.5rem;height:38px;padding:0 .8rem 0 .7rem;border:0;border-radius:999px;background:rgba(255,255,255,.1);color:var(--ink);font:500 14.72px/1 var(--sans);cursor:pointer;transition:background .2s}
+.lang__btn:hover,.lang__btn[aria-expanded=true]{background:rgba(255,255,255,.17)}
+.lang .fl,.mlang .fl{width:20px;height:20px;flex:none;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.2);fill:none;stroke:none}
+.lang .chev,.mlang .chev{width:14px;height:14px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;opacity:.7;transition:transform .25s}
+.lang__btn[aria-expanded=true] .chev,.mlang__btn[aria-expanded=true] .chev{transform:rotate(180deg)}
+.lang .ck,.mlang .ck{width:16px;height:16px;margin-left:auto;flex:none;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+[data-lang][aria-current=true] .ck{opacity:1}
+.lang__list{position:absolute;right:0;top:calc(100% + .6rem);z-index:5;min-width:200px;margin:0;padding:.4rem;list-style:none;display:grid;gap:2px;border:1px solid var(--line);border-radius:14px;background:rgb(var(--hxr));box-shadow:0 16px 40px rgba(0,0,0,.35);opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .18s,transform .18s,visibility 0s .18s}
+.lang.is-open .lang__list{opacity:1;visibility:visible;transform:none;transition:opacity .18s,transform .18s}
+.lang__opt,.mmlist .mlang__opt{display:flex;align-items:center;gap:.7rem;padding:.65rem .75rem;border-radius:10px;color:var(--ink);text-decoration:none;font:500 14.72px/1.2 var(--sans);letter-spacing:0;text-transform:none}
+.lang__opt:hover,.mmlist .mlang__opt:hover{background:rgba(255,255,255,.08)}
+.lang__opt[aria-current=true],.mmlist .mlang__opt[aria-current=true]{color:var(--accent);background:color-mix(in srgb,var(--accent) 13%,transparent)}
+.lang__btn:focus-visible,.lang__opt:focus-visible,.mlang__btn:focus-visible,.mmlist .mlang__opt:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mlang{margin-top:.35rem;padding-top:.35rem;border-top:1px solid var(--line)}
+.mlang__btn{width:100%;display:flex;align-items:center;gap:.7rem;padding:.7rem .9rem;border:0;border-radius:8px;background:transparent;color:var(--ink);font:500 12.8px/1.5 "DM Mono",ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;text-align:left;cursor:pointer}
+.mlang__btn .chev{margin-left:auto}
+.mlang__btn:hover,.mlang__btn[aria-expanded=true]{background:var(--card)}
+.mlang__panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .28s ease}
+.mlang.is-open .mlang__panel{grid-template-rows:1fr}
+.mlang__in{min-height:0;overflow:hidden;display:grid;gap:2px;padding-top:0;visibility:hidden;transition:visibility 0s .28s}
+.mlang.is-open .mlang__in{visibility:visible;padding-top:.3rem;transition:none}
+.mmlist{max-height:calc(100dvh - 7rem);overflow-y:auto;overscroll-behavior:contain}
+@media(max-width:1060px){.lang{display:none}}
+@media(prefers-reduced-motion:reduce){.lang__list,.mlang__panel,.lang .chev,.mlang .chev{transition:none}}
+
 /* WhatsApp flutuante: #004530; no celular só o ícone */
 .wafab{background:#004530!important}
 .wafab:hover,.wafab:focus-visible{background:#00593f!important}
@@ -289,11 +316,34 @@ html body .hx .actions .btn{flex:0 0 auto;padding:.6rem 1rem;font-size:14px;gap:
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
 <div class="progress" aria-hidden="true"><i></i></div>
 <header class="pill">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="fl-br" viewBox="0 0 24 24"><rect width="24" height="24" fill="#009b3a"/><path d="M12 4.2 21.3 12 12 19.8 2.7 12z" fill="#fedf00"/><circle cx="12" cy="12" r="4.6" fill="#002776"/><path d="M7.5 11.3Q12.4 10 16.5 13.3" stroke="#fff" stroke-width=".9" fill="none"/></symbol>
+<symbol id="fl-us" viewBox="0 0 24 24"><rect width="24" height="24" fill="#fff"/><g fill="#b22234"><rect y="0" width="24" height="1.85"/><rect y="3.7" width="24" height="1.85"/><rect y="7.4" width="24" height="1.85"/><rect y="11.1" width="24" height="1.85"/><rect y="14.8" width="24" height="1.85"/><rect y="18.5" width="24" height="1.85"/><rect y="22.2" width="24" height="1.85"/></g><rect width="13" height="12.95" fill="#3c3b6e"/><g fill="#fff"><circle cx="2.6" cy="2.8" r=".6"/><circle cx="6.5" cy="2.8" r=".6"/><circle cx="10.4" cy="2.8" r=".6"/><circle cx="4.5" cy="5.6" r=".6"/><circle cx="8.5" cy="5.6" r=".6"/><circle cx="2.6" cy="8.4" r=".6"/><circle cx="6.5" cy="8.4" r=".6"/><circle cx="10.4" cy="8.4" r=".6"/><circle cx="4.5" cy="11" r=".6"/><circle cx="8.5" cy="11" r=".6"/></g></symbol>
+<symbol id="fl-es" viewBox="0 0 24 24"><rect width="24" height="24" fill="#c60b1e"/><rect y="6" width="24" height="12" fill="#ffc400"/><rect x="6.6" y="9.6" width="3.2" height="4.8" rx="1" fill="#c60b1e" opacity=".85"/></symbol>
+<symbol id="ic-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="ic-ck" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+</defs></svg>
 <div class="wrap">
 <a class="who" href="#topo" aria-label="ALETOR, início"><img class="logo" src="/assets/img/logo-0.webp" width="125" height="20" alt="ALETOR"></a>
 <nav aria-label="Principal"><a href="https://alexandretorres.com.br/posicionamento/">EU</a><a href="https://alexandretorres.com.br/voce">VOCÊ</a><a href="/portfolio/">O QUE FAÇO</a><a href="/conceito">CONCEITO</a><a href="/blog">BLOG</a><a href="/contato">CONTATO</a></nav>
 <div class="right">
-<details class="mm"><summary aria-label="Abrir menu"><svg class="hb" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="cl" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Menu</span></summary><div class="mmlist"><a href="https://alexandretorres.com.br/posicionamento/">EU</a><a href="https://alexandretorres.com.br/voce">VOCÊ</a><a href="/portfolio/">O QUE FAÇO</a><a href="/conceito">CONCEITO</a><a href="/produtos">PRODUTOS</a><a href="/blog">BLOG</a><a href="/contato">CONTATO</a></div></details>
+<details class="mm"><summary aria-label="Abrir menu"><svg class="hb" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="cl" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Menu</span></summary><div class="mmlist"><a href="https://alexandretorres.com.br/posicionamento/">EU</a><a href="https://alexandretorres.com.br/voce">VOCÊ</a><a href="/portfolio/">O QUE FAÇO</a><a href="/conceito">CONCEITO</a><a href="/produtos">PRODUTOS</a><a href="/blog">BLOG</a><a href="/contato">CONTATO</a><div class="mlang" id="mlang">
+<button class="mlang__btn" type="button" aria-expanded="false" aria-controls="mlang-panel" aria-label="Idioma: Português"><svg class="fl" aria-hidden="true"><use href="#fl-br"/></svg><span class="lang__cur">Português</span><svg class="chev" aria-hidden="true"><use href="#ic-chev"/></svg></button>
+<div class="mlang__panel" id="mlang-panel"><div class="mlang__in">
+<a class="mlang__opt" href="/" hreflang="pt-BR" data-lang="pt" aria-current="true"><svg class="fl" aria-hidden="true"><use href="#fl-br"/></svg><span>Português</span><svg class="ck" aria-hidden="true"><use href="#ic-ck"/></svg></a>
+<a class="mlang__opt" href="/en/" hreflang="en" data-lang="en"><svg class="fl" aria-hidden="true"><use href="#fl-us"/></svg><span>Inglês</span><svg class="ck" aria-hidden="true"><use href="#ic-ck"/></svg></a>
+<a class="mlang__opt" href="/es/" hreflang="es" data-lang="es"><svg class="fl" aria-hidden="true"><use href="#fl-es"/></svg><span>Espanhol</span><svg class="ck" aria-hidden="true"><use href="#ic-ck"/></svg></a>
+</div></div>
+</div></div></details>
+<div class="lang" id="lang">
+<button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="lang-list" aria-label="Idioma: Português"><svg class="fl" aria-hidden="true"><use href="#fl-br"/></svg><span class="lang__cur">Português</span><svg class="chev" aria-hidden="true"><use href="#ic-chev"/></svg></button>
+<ul class="lang__list" id="lang-list">
+<li><a class="lang__opt" href="/" hreflang="pt-BR" data-lang="pt" aria-current="true"><svg class="fl" aria-hidden="true"><use href="#fl-br"/></svg><span>Português</span><svg class="ck" aria-hidden="true"><use href="#ic-ck"/></svg></a></li>
+<li><a class="lang__opt" href="/en/" hreflang="en" data-lang="en"><svg class="fl" aria-hidden="true"><use href="#fl-us"/></svg><span>Inglês</span><svg class="ck" aria-hidden="true"><use href="#ic-ck"/></svg></a></li>
+<li><a class="lang__opt" href="/es/" hreflang="es" data-lang="es"><svg class="fl" aria-hidden="true"><use href="#fl-es"/></svg><span>Espanhol</span><svg class="ck" aria-hidden="true"><use href="#ic-ck"/></svg></a></li>
+</ul>
+</div>
+
 
 <a class="btn btn-solid" href="https://wa.me/5527996252050?text=Ol%C3%A1%2C%20Alexandre%21%20Vim%20pelo%20site%20e%20quero%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener"><span class="lg">Solicitar </span>orçamento <svg class="ar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </div>
@@ -412,9 +462,38 @@ html body .hx .actions .btn{flex:0 0 auto;padding:.6rem 1rem;font-size:14px;gap:
 </div></div>
 </footer>
 <a class="wafab" id="wafab" href="https://wa.me/5527996252050?text=Ol%C3%A1%2C%20Alexandre%21%20Vim%20pelo%20site%20e%20quero%20conversar." target="_blank" rel="noopener" aria-label="Falar com Alexandre pelo WhatsApp" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-wa"/></svg><span>Falar no WhatsApp</span></a>
+<script>/* Seletor de idiomas (desktop + mobile). Idioma atual = <html lang>. */
+(function(){
+var L={pt:{n:'Português',f:'br'},en:{n:'Inglês',f:'us'},es:{n:'Espanhol',f:'es'}};
+var cur=(document.documentElement.lang||'pt').slice(0,2).toLowerCase();if(!L[cur])cur='pt';
+var d=document.getElementById('lang'),m=document.getElementById('mlang'),mm=document.querySelector('details.mm');
+function qa(r,s){return Array.prototype.slice.call(r.querySelectorAll(s))}
+[d,m].forEach(function(r){if(!r)return;
+qa(r,'[data-lang]').forEach(function(a){if(a.dataset.lang===cur)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});
+qa(r,'.lang__cur').forEach(function(e){e.textContent=L[cur].n});
+qa(r,'button .fl use').forEach(function(u){u.setAttribute('href','#fl-'+L[cur].f)});
+qa(r,'button').forEach(function(b){b.setAttribute('aria-label','Idioma: '+L[cur].n)})});
+function wire(root,btn,items){if(!root)return;var b=root.querySelector(btn);
+function set(o){root.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o?'true':'false')}
+root._set=set;
+b.addEventListener('click',function(e){e.stopPropagation();set(!root.classList.contains('is-open'))});
+b.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();set(true);var l=qa(root,items);setTimeout(function(){(e.key==='ArrowUp'?l[l.length-1]:l[0]).focus()},30)}});
+root.addEventListener('keydown',function(e){var l=qa(root,items),i=l.indexOf(document.activeElement);
+if(e.key==='Escape'&&root.classList.contains('is-open')){e.stopPropagation();set(false);b.focus()}
+else if(i>-1&&e.key==='ArrowDown'){e.preventDefault();l[(i+1)%l.length].focus()}
+else if(i>-1&&e.key==='ArrowUp'){e.preventDefault();l[(i-1+l.length)%l.length].focus()}});
+qa(root,items).forEach(function(a){a.addEventListener('click',function(e){
+try{localStorage.setItem('aletor-lang',a.dataset.lang)}catch(x){}
+if(a.dataset.lang===cur){e.preventDefault();set(false);if(mm)mm.removeAttribute('open')}})})}
+wire(d,'.lang__btn','.lang__opt');wire(m,'.mlang__btn','.mlang__opt');
+document.addEventListener('click',function(e){if(d&&!d.contains(e.target))d._set(false)});
+if(mm)mm.addEventListener('toggle',function(){if(!mm.open&&m)m._set(false)});
+document.addEventListener('click',function(e){if(m&&!m.contains(e.target))m._set(false)});
+})();
+</script>
 <script>/* Marcador do menu: acompanha a página atual (funciona no servidor e abrindo o arquivo direto no PC). */
 (function(){function k(u){var s=u.pathname.replace(/\/+$/,'').split('/').pop().replace(/\.html?$/i,'').toLowerCase();return(s===''||s==='index')?'home':s}
-var cur=k(location),all=document.querySelectorAll('header.pill .who,header.pill nav a,header.pill .mmlist a');
+var cur=k(location),all=document.querySelectorAll('header.pill .who,header.pill nav a,header.pill .mmlist>a');
 all.forEach(function(a){a.removeAttribute('aria-current')});
 all.forEach(function(a){var u;try{u=new URL(a.getAttribute('href'),location.href)}catch(e){return}
 if(u.hostname!==location.hostname)return;if(k(u)===cur)a.setAttribute('aria-current','page')})})();
