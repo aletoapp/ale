@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Razão Fit — A academia que mexe com você</title>
+<meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="description" content="Alguns chegam para emagrecer. Outros para ganhar força. Outros simplesmente porque decidiram voltar a cuidar de si. Seja qual for a sua razão, existe um caminho esperando por você.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='8' fill='%2314102B'/%3E%3Ctext x='50' y='67' font-family='Georgia' font-size='48' text-anchor='middle' fill='%23fff'%3ER%3Ctspan fill='%2300A651'%3EF%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css?v=2">
+<script src="js/app.js?v=2" defer></script>
+</head>
+<body>
+<div id="abertura" aria-hidden="true"><span></span><b></b><i></i></div>
+<noscript><link rel="stylesheet" href="css/noscript.css"></noscript>
+<!-- HEADER -->
+<header>
+  <div class="wrap nav-row">
+    <a href="#hero" class="logo">Razão <span class="g">Fit</span></a>
+
+    <nav class="main">
+      <a href="https://www.razoesdocorpo.com/academia/convenios.html" class="nav-link">Convênios</a>
+
+      <div style="position:relative;" class="has-mega">
+        <a href="#atividades" class="nav-link">Atividades <i class="caret"></i></a>
+        <div class="mega wide">
+          <a href="https://www.razoesdocorpo.com/atividades/fitness.html">Fitness</a>
+          <a href="https://www.razoesdocorpo.com/atividades/musculacao.html">Musculação</a>
+          <a href="https://www.razoesdocorpo.com/atividades/pilates.html">Pilates</a>
+          <a href="https://www.razoesdocorpo.com/atividades/piscina.html">Piscina</a>
+          <a href="https://www.razoesdocorpo.com/atividades/ritmos.html">Ritmos</a>
+          <a href="https://www.razoesdocorpo.com/atividades/artes-marciais.html">Artes Marciais</a>
+          <a href="https://www.razoesdocorpo.com/atividades/fisioterapia.html">Fisioterapia</a>
+          <a href="https://www.razoesdocorpo.com/atividades/rc-personal.html">Razão Fit Personal</a>
+          <a href="#" onclick="openModal('modalHorarios');return false;">Quadro de Horários</a>
+          <a href="#contato">Contato</a>
+        </div>
+      </div>
+
+      <a href="#galeria" class="nav-link">Galeria</a>
+      <a href="#imc" class="nav-link">IMC</a>
+    </nav>
+
+    <button type="button" class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    <div class="nav-actions" id="navActions">
+      <a href="#" onclick="openModal('modalHorarios');return false;" class="btn btn-outline">Horários</a>
+      <a href="#contato" class="btn btn-green btn-forest">Matricule-se</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="live-badge"><span class="pulse-dot"></span>Unidades abertas agora</div>
+      <div class="tag hero-eyebrow" style="color:rgba(255,255,255,.45);">
+        Vitória · ES — Mais de 30 anos mexendo com a cidade
+      </div>
+      <h1>O corpo muda.<br>A <em>razão</em> é sua.</h1>
+      <p class="body-l">Alguns chegam para emagrecer. Outros para ganhar força. Outros simplesmente porque decidiram voltar a cuidar de si. Seja qual for a sua razão, existe um caminho esperando por você.</p>
+      <div class="hero-cta">
+        <a href="#contato" class="btn btn-green btn-forest">Conhecer uma unidade</a>
+        <a href="#atividades" class="btn btn-outline-w">Ver atividades</a>
+      </div>
+      <div class="hero-stats">
+        <svg class="hero-freq-line" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true">
+          <polyline points="0,20 60,20 80,20 95,15 110,20 125,20 145,20 155,34 165,4 175,28 185,20 205,20 225,14 245,20 260,20
+                     320,20 380,20 400,20 415,15 430,20 445,20 465,20 475,34 485,4 495,28 505,20 525,20 545,14 565,20 580,20
+                     640,20 700,20 720,20 735,15 750,20 765,20 785,20 795,34 805,4 815,28 825,20 845,20 865,14 885,20 900,20
+                     1000,20" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="1.5"/>
+        </svg>
+        <div class="hstat"><b id="cnt1">0</b><span>Modalidades</span></div>
+        <div class="hstat"><b id="cnt2">0</b><span>Anos de história</span></div>
+        <div class="hstat"><b>100%</b><span>Acompanhamento profissional</span></div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <span class="hcard-badge">Razão Fit Personal</span>
+      <h2 class="hc-t">Treino sob medida, em qualquer unidade</h2>
+      <p>Avaliação física, plano individual e acompanhamento direto — para ir além da esteira.</p>
+      <div class="hcard-grid">
+        <div class="hcard-item"><div class="label">Convênios</div><div class="val">Empresas & planos parceiros</div></div>
+        <div class="hcard-item"><div class="label">Fisioterapia</div><div class="val">Reabilita e previne</div></div>
+        <div class="hcard-item"><div class="label">Piscina</div><div class="val">Hidro & natação</div></div>
+        <div class="hcard-item"><div class="label">Horários</div><div class="val">Manhã à noite, todo dia</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUA RAZÃO -->
+<section id="razao"><div class="wrap">
+<h2>Qual é a sua razão hoje?</h2>
+<div class="chips" role="group" aria-label="Escolha seu objetivo">
+<button type="button" aria-pressed="false" data-m="musculacao,fitness,ritmos" data-t="Emagrecer">Emagrecer</button>
+<button type="button" aria-pressed="false" data-m="musculacao,rc-personal" data-t="Ganhar força">Ganhar força</button>
+<button type="button" aria-pressed="false" data-m="piscina,pilates,fitness" data-t="Voltar a me mexer">Voltar a me mexer</button>
+<button type="button" aria-pressed="false" data-m="fisioterapia,pilates,piscina" data-t="Cuidar de dores">Cuidar de dores</button>
+<button type="button" aria-pressed="false" data-m="ritmos,artes-marciais,piscina" data-t="Aliviar o estresse">Aliviar o estresse</button>
+</div>
+<div class="plano" aria-live="polite"><p id="planoTxt">Escolha um objetivo e veja por onde começar.</p><a id="planoBtn" class="btn btn-green" target="_blank" rel="noopener" hidden>Enviar pelo WhatsApp</a></div>
+</div></section>
+
+<!-- ATIVIDADES -->
+<section id="atividades">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="tag" style="margin-bottom:14px;">O que mexe com você</div>
+        <h2>Um corpo, <em>várias</em><br>formas de cuidar dele.</h2>
+      </div>
+      <p class="body-l">Cada modalidade resolve um objetivo real — perder peso, ganhar força, recuperar movimento ou simplesmente gostar do processo.</p>
+    </div>
+    <div class="activities-grid reveal">
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/fitness.html"><div class="act-icon">01</div><div class="act-name">Fitness</div><p class="act-desc">Aulas dinâmicas para queimar, fortalecer e nunca enjoar.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/musculacao.html"><div class="act-icon">02</div><div class="act-name">Musculação</div><p class="act-desc">Pesos livres e máquinas com supervisão constante.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/pilates.html"><div class="act-icon">03</div><div class="act-name">Pilates</div><p class="act-desc">Consciência corporal, postura e fortalecimento do centro.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card act-card-piscina" href="https://www.razoesdocorpo.com/atividades/piscina.html">
+        <svg class="wave-bg" viewBox="0 0 200 40" preserveAspectRatio="none" aria-hidden="true">
+          <path class="w1" d="M0 20 C 12.5 10, 37.5 10, 50 20 S 87.5 30, 100 20 S 137.5 10, 150 20 S 187.5 30, 200 20 L 200 40 L 0 40 Z M200 20 C 212.5 10, 237.5 10, 250 20 S 287.5 30, 300 20 S 337.5 10, 350 20 S 387.5 30, 400 20 L 400 40 L 200 40 Z" fill="var(--blue)"/>
+          <path class="w2" d="M0 26 C 12.5 18, 37.5 18, 50 26 S 87.5 34, 100 26 S 137.5 18, 150 26 S 187.5 34, 200 26 L 200 40 L 0 40 Z M200 26 C 212.5 18, 237.5 18, 250 26 S 287.5 34, 300 26 S 337.5 18, 350 26 S 387.5 34, 400 26 L 400 40 L 200 40 Z" fill="var(--blue-l)"/>
+          <path class="w3" d="M0 32 C 12.5 26, 37.5 26, 50 32 S 87.5 38, 100 32 S 137.5 26, 150 32 S 187.5 38, 200 32 L 200 40 L 0 40 Z M200 32 C 212.5 26, 237.5 26, 250 32 S 287.5 38, 300 32 S 337.5 26, 350 32 S 387.5 38, 400 32 L 400 40 L 200 40 Z" fill="var(--white)"/>
+        </svg>
+        <div class="act-icon">04</div><div class="act-name">Piscina</div><p class="act-desc">Hidroginástica e natação para todas as idades e níveis.</p><span class="act-arrow">Explorar →</span>
+      </a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/ritmos.html"><div class="act-icon">05</div><div class="act-name">Ritmos</div><p class="act-desc">Dança, energia e suor — cada aula rende resultado.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/artes-marciais.html"><div class="act-icon">06</div><div class="act-name">Artes Marciais</div><p class="act-desc">Disciplina, defesa pessoal e condicionamento em um só treino.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/fisioterapia.html"><div class="act-icon">07</div><div class="act-name">Fisioterapia</div><p class="act-desc">Recuperação, prevenção de lesões e cuidado clínico integrado.</p><span class="act-arrow">Explorar →</span></a>
+      <a class="act-card" href="https://www.razoesdocorpo.com/atividades/rc-personal.html"><div class="act-icon">08</div><div class="act-name">Razão Fit Personal</div><p class="act-desc">Acompanhamento individual com planejamento exclusivo.</p><span class="act-arrow">Explorar →</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- VÍDEOS -->
+<section class="video-band" id="galeria">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="tag" style="color:var(--green);margin-bottom:14px;">Galeria de vídeos</div>
+        <h2>Veja o <em>movimento</em><br>antes de sentir.</h2>
+      </div>
+      <p class="body-l">Aulas, estrutura e bastidores — para conhecer a academia antes mesmo de pisar nela.</p>
+    </div>
+    <div class="video-grid reveal">
+      <div class="video-card has-thumb" data-bg="1.jpg" onclick="openVideoModal('QnK5fKgUaQ4','Tour pela unidade')">
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Tour pela unidade</span>
+      </div>
+      <div class="video-card has-thumb" data-bg="2.jpg" onclick="openVideoModal('bNlsBQxB3Yo','Aula de Ritmos')">
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Aula de Ritmos</span>
+      </div>
+      <div class="video-card has-thumb" data-bg="3.jpg" onclick="openVideoModal('BV2lVPR1lZY','Musculação na prática')">
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Musculação na prática</span>
+      </div>
+      <div class="video-card has-thumb" data-bg="4.jpg" onclick="openVideoModal('WD32QnG_it4','Piscina & Hidro')">
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Piscina & Hidro</span>
+      </div>
+      <div class="video-card is-soon" aria-disabled="true">
+        <span class="soon-badge">Em breve</span>
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Pilates</span>
+      </div>
+      <div class="video-card is-soon" aria-disabled="true">
+        <span class="soon-badge">Em breve</span>
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Artes Marciais</span>
+      </div>
+      <div class="video-card is-soon" aria-disabled="true">
+        <span class="soon-badge">Em breve</span>
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Fisioterapia</span>
+      </div>
+      <div class="video-card is-soon" aria-disabled="true">
+        <span class="soon-badge">Em breve</span>
+        <div class="play-btn"><svg viewBox="0 0 10 12"><path d="M0 0l10 6-10 6z"/></svg></div>
+        <span class="vc-label">Razão Fit Personal</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IMC -->
+<section class="imc-section" id="imc">
+  <div class="wrap">
+    <div class="imc-widget reveal">
+      <div class="lp-container-split">
+
+        <!-- Coluna esquerda -->
+        <div class="coluna-info">
+          <h3>Por que medir o seu IMC?</h3>
+          <p>O Índice de Massa Corporal é o primeiro passo para mapear sua saúde biológica. Ele serve como o ponto de partida ideal para alinhar suas calorias diárias e definir se o seu foco atual deve ser o ganho de massa densa ou a queima eficiente de gordura.</p>
+        </div>
+
+        <!-- Coluna direita -->
+        <div class="lp-card">
+          <h2>Descubra seu Potencial Físico</h2>
+          <div class="headline">Insira seus dados para analisar sua composição basal.</div>
+
+          <div class="input-group">
+            <div class="input-field">
+              <label for="altura">Altura (m)</label>
+              <input type="number" id="altura" placeholder="Ex: 1.69" step="0.01" min="1.0" max="2.5" inputmode="decimal" autocomplete="off">
+            </div>
+            <div class="input-group" style="margin-bottom:0;flex:1;">
+              <div class="input-field">
+                <label for="peso">Peso (kg)</label>
+                <input type="number" id="peso" placeholder="Ex: 64" step="0.1" min="30" max="250" inputmode="decimal" autocomplete="off">
+              </div>
+            </div>
+          </div>
+
+          <div class="resultado-wrapper" id="resultado-bloco" role="status" aria-live="polite">
+            <div class="score-display">
+              <span id="imc-numero" style="color:var(--neutral-gray);">--.-</span> <span style="font-size:1rem;color:var(--text-muted);font-weight:400;">IMC</span>
+            </div>
+
+            <div class="barra-container">
+              <div class="marcador-alvo" id="ponteiro"></div>
+              <div class="barra-trilho" id="trilho">
+                <div class="zona z-recup"></div>
+                <div class="zona z-atleta"></div>
+                <div class="zona z-carga"></div>
+                <div class="zona z-ajuste"></div>
+              </div>
+            </div>
+
+            <div class="cta-box">
+              <h3 id="cta-titulo" style="color:var(--text-muted);">Aguardando dados...</h3>
+              <p id="cta-texto" style="color:var(--text-muted);">Aqui vou te dar o resultado e a análise do seu potencial estético assim que preencher sua altura e peso acima.</p>
+              <a href="https://wa.me/5527996252050" target="_blank" rel="noopener" class="btn-conversao" id="cta-botao" aria-disabled="true" tabindex="-1">Preencha os Campos</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="tag" style="margin-bottom:14px;">Perguntas frequentes</div>
+        <h2>Ainda com <em>dúvidas?</em><br>A gente responde.</h2>
+      </div>
+      <p class="body-l">As dúvidas mais comuns de quem está pensando em dar o primeiro passo — respondidas sem enrolação.</p>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Não tenho uma rotina fixa e meu tempo é curto. Vou acabar pagando e não indo?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>Na Razão Fit, seu plano não engessa sua semana. Com uma ampla grade de horários e modalidades que vão da musculação rápida a aulas dinâmicas de ritmos e pilates, você molda a academia ao seu dia — e não o contrário.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Tenho vergonha por estar fora de forma. Vou me sentir deslocado ou julgado?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>Nosso ambiente ignora o mito da "academia perfeita apenas para atletas". Nosso ecossistema acolhe desde quem busca reabilitação até quem está dando o primeiro passo. Aqui, cada um foca na própria evolução e nossos professores garantem que você se sinta seguro e respeitado.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Nunca treinei ou não sei usar os aparelhos. Vou ficar sem saber o que fazer?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>Absolutamente não. Você passará por uma orientação inicial direcionada aos seus limites e terá seu treino detalhado na palma da mão pelo nosso aplicativo, enquanto nossos instrutores circulam constantemente pela área para corrigir sua postura e te direcionar.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Já me matriculei em outras academias e desisti no primeiro mês. Por que seria diferente agora?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>As pessoas desistem porque a musculação isolada pode se tornar monótona. Nosso diferencial está na variedade: se estiver sem energia para aparelhos, você pode optar por piscina, pilates ou artes marciais. Variando os estímulos, o hábito se constrói naturalmente.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Sinto dores musculares, nas articulações ou na coluna. A academia não vai piorar minha situação?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>O exercício orientado é o principal remédio para dores crônicas. Temos o diferencial da integração direta com serviços de Fisioterapia e Pilates. Nossos profissionais adaptam os treinos para fortalecer exatamente o que seu corpo precisa para blindar as articulações.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Preciso me trancar em um plano anual longo logo de início para ter resultados?
+          <span class="faq-plus"></span>
+        </button>
+        <div class="faq-a"><p>Não. Embora a continuidade traga melhores benefícios, oferecemos opções flexíveis para que você dê o primeiro passo sem travas burocráticas ou psicológicas. O mais importante é começar; a consistência será uma consequência natural do bem-estar que vai sentir.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP CONVÊNIOS -->
+<div class="strip">
+  <div class="wrap">
+    <span class="strip-label"><svg class="conv-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1.4 1.4 0 0 0 2-2m-1-1 2.5 2.5a1.4 1.4 0 0 0 2-2l-3.9-3.9-1.4 1.4a2 2 0 0 1-2.8-2.8l2.8-2.8a5 5 0 0 1 6 0L21 9M3 4v11l6 6a1.4 1.4 0 0 0 2-2M3 5l5-1 2 1m11-1v11h-3"/></svg><span class="acesa">Convênios & parceiros aceitos</span><svg class="conv-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="1.5"/><circle cx="8" cy="11" r="2"/><path d="M5 16c.6-2 5.4-2 6 0m3-6h5m-5 4 1.5 1.5L19 12.5"/></svg></span>
+    <div class="strip-carousel">
+      <div class="strip-track">
+        <span>Plano A</span><span>Plano B</span><span>Plano C</span><span>Plano D</span><span>Plano E</span>
+        <span>Plano A</span><span>Plano B</span><span>Plano C</span><span>Plano D</span><span>Plano E</span>
+      </div>
+    </div>
+    <a href="https://www.razoesdocorpo.com/academia/convenios.html" class="btn btn-outline">Ver todos os convênios</a>
+  </div>
+</div>
+
+<!-- CTA FINAL -->
+<section class="cta-final" id="contato">
+  <div class="wrap reveal">
+    <div class="tag" style="justify-content:center;color:rgba(255,255,255,.35);">Próximo passo</div>
+    <div class="green-rule" style="margin-top:16px;"></div>
+    <h2>Você não precisa esperar a segunda-feira.<br>Nem o próximo mês.<br><em>Basta dar o primeiro passo. Nós cuidamos do restante.</em></h2>
+    <p class="body-l" style="margin:18px auto 36px;text-align:center;">Fale com a equipe, conheça a estrutura e monte seu plano. Sem enrolação, sem letra miúda.</p>
+    <div class="cta-btns">
+      <a href="tel:+5527996252050" class="btn btn-green btn-forest">(27) 99625-2050</a>
+      <a href="#" onclick="openModal('modalTrabalhe');return false;" class="btn btn-outline-w">Trabalhe Conosco</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">Razão <span class="g">Fit</span></div>
+        <p>A academia que mexe com você. Várias unidades em Vitória/ES, um só padrão de cuidado.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.4v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2c2.7 0 3.1 0 4.1.1 1 .1 1.7.2 2.3.5.6.2 1.1.6 1.6 1.1.5.5.8.9 1.1 1.6.2.6.4 1.3.5 2.3.1 1 .1 1.4.1 4.1s0 3.1-.1 4.1c-.1 1-.2 1.7-.5 2.3-.2.6-.6 1.1-1.1 1.6-.5.5-.9.8-1.6 1.1-.6.2-1.3.4-2.3.5-1 .1-1.4.1-4.1.1s-3.1 0-4.1-.1c-1-.1-1.7-.2-2.3-.5-.6-.2-1.1-.6-1.6-1.1-.5-.5-.8-.9-1.1-1.6-.2-.6-.4-1.3-.5-2.3C2 15.1 2 14.7 2 12s0-3.1.1-4.1c.1-1 .2-1.7.5-2.3.2-.6.6-1.1 1.1-1.6.5-.5.9-.8 1.6-1.1.6-.2 1.3-.4 2.3-.5C8.9 2 9.3 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.2-8.4a1.2 1.2 0 1 0 0-2.4 1.2 1.2 0 0 0 0 2.4z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M21.6 7.2s-.2-1.5-.8-2.1c-.8-.8-1.7-.8-2.1-.9C15.9 4 12 4 12 4s-3.9 0-6.7.2c-.4 0-1.3.1-2.1.9-.6.6-.8 2.1-.8 2.1S2 9 2 10.7v1.6c0 1.7.2 3.5.2 3.5s.2 1.5.8 2.1c.8.8 1.9.8 2.4.9 1.7.2 7.6.2 7.6.2s3.9 0 6.7-.2c.4 0 1.3-.1 2.1-.9.6-.6.8-2.1.8-2.1s.2-1.7.2-3.5v-1.6c0-1.7-.2-3.5-.2-3.5zM9.9 14.6V9l5.4 2.8-5.4 2.8z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h3>A Academia</h3>
+        <a href="https://www.razoesdocorpo.com/academia/convenios.html">Convênios</a>
+        <a href="#" onclick="openModal('modalTrabalhe');return false;">Trabalhe Conosco</a>
+      </div>
+      <div class="foot-col">
+        <h3>Atividades</h3>
+        <a href="https://www.razoesdocorpo.com/atividades/fitness.html">Fitness</a>
+        <a href="https://www.razoesdocorpo.com/atividades/musculacao.html">Musculação</a>
+        <a href="https://www.razoesdocorpo.com/atividades/pilates.html">Pilates</a>
+        <a href="https://www.razoesdocorpo.com/atividades/piscina.html">Piscina</a>
+        <a href="https://www.razoesdocorpo.com/atividades/ritmos.html">Ritmos</a>
+      </div>
+      <div class="foot-col">
+        <h3>Mais</h3>
+        <a href="https://www.razoesdocorpo.com/atividades/artes-marciais.html">Artes Marciais</a>
+        <a href="https://www.razoesdocorpo.com/atividades/fisioterapia.html">Fisioterapia</a>
+        <a href="https://www.razoesdocorpo.com/atividades/rc-personal.html">Razão Fit Personal</a>
+        <a href="#" onclick="openModal('modalHorarios');return false;">Quadro de Horários</a>
+        <a href="#imc">Calcule seu IMC</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Av. Marechal Campos, 67, Vitória/ES · (27) 99625-2050 · © Academia Razão Fit. Todos os direitos reservados.</span>
+      <a href="#">Política de Privacidade</a>
+    </div>
+  </div>
+</footer>
+
+<!-- RÁDIO AO VIVO (player embutido, sem modal) -->
+<div class="radio-float" id="radioFloat">
+  <button class="radio-toggle" id="radioToggle" aria-label="Ouvir a Rádio Razão Fit">
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+  </button>
+  <div class="radio-info">
+    <span class="rlabel"><span class="pulse-dot"></span>Ao vivo</span>
+    <span class="rname">Rádio Razão Fit</span>
+  </div>
+  <audio id="radioAudio" preload="none" src="https://everest.radionanet.com/razoes"></audio>
+</div>
+
+<!-- WHATSAPP FLUTUANTE -->
+<a class="wa-float" href="https://wa.me/5527996252050" target="_blank" rel="noopener" aria-label="Fale pelo WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15l-1.1 4 4.2-1.1A10 10 0 1 0 12 2zm5.8 14.2c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.2-3.5-.7-2.9-1.1-4.8-4-5-4.2-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.1.3-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.4.2.5.3.1.2.1.9-.1 1.5z"/></svg>
+</a>
+
+<!-- VOLTAR AO TOPO -->
+<button class="top-btn" id="topBtn" aria-label="Voltar ao topo">
+  <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
+</button>
+
+<!-- MODAL: VÍDEO -->
+<div class="modal-overlay video-modal-overlay" id="modalVideo" onclick="if(event.target===this)closeVideoModal()">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeVideoModal()" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="video-frame">
+      <iframe id="videoModalIframe"  title="Vídeo Razão Fit" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+    <div class="video-modal-title" id="videoModalTitle"></div>
+  </div>
+</div>
+
+<!-- MODAL: HORÁRIOS -->
+<div class="modal-overlay" id="modalHorarios" onclick="if(event.target===this)closeModal('modalHorarios')">
+  <div class="modal-box wide">
+    <button class="modal-close" onclick="closeModal('modalHorarios')" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="tag modal-tag">Quadro de horários</div>
+    <h3>Tem horário pra <em style="font-style:italic;color:var(--green);">toda</em> rotina.</h3>
+    <p class="body-l">Confira os horários por modalidade. Podem variar por unidade — confirme com a recepção antes de ir.</p>
+    <div style="overflow-x:auto;">
+      <table class="sched-table">
+        <thead>
+          <tr><th>Modalidade</th><th>Seg–Sex</th><th>Sábado</th><th>Domingo</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Musculação</td><td>06h–22h</td><td>08h–14h</td><td>Fechado</td></tr>
+          <tr><td>Fitness</td><td>06h30–21h</td><td>09h–12h</td><td>Fechado</td></tr>
+          <tr><td>Pilates</td><td>07h–20h</td><td>09h–12h</td><td>Fechado</td></tr>
+          <tr><td>Piscina</td><td>06h–21h</td><td>08h–13h</td><td>08h–12h</td></tr>
+          <tr><td>Ritmos</td><td>18h–21h</td><td>10h–12h</td><td>Fechado</td></tr>
+          <tr><td>Artes Marciais</td><td>17h–21h</td><td>09h–11h</td><td>Fechado</td></tr>
+          <tr><td>Fisioterapia</td><td>07h–19h</td><td>08h–12h</td><td>Fechado</td></tr>
+          <tr><td>Razão Fit Personal</td><td>06h–22h</td><td>08h–14h</td><td>Sob agenda</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sched-note">Horários de referência, sujeitos a alteração conforme a unidade. Para confirmar a grade da unidade mais próxima de você, fale com a recepção pelo WhatsApp.</p>
+  </div>
+</div>
+
+<!-- MODAL: TRABALHE CONOSCO -->
+<div class="modal-overlay" id="modalTrabalhe" onclick="if(event.target===this)closeModal('modalTrabalhe')">
+  <div class="modal-box">
+    <button class="modal-close" onclick="closeModal('modalTrabalhe')" aria-label="Fechar">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="tag modal-tag">Trabalhe conosco</div>
+    <h3>Quer fazer parte do <em style="font-style:italic;color:var(--green);">time</em>?</h3>
+    <p class="body-l">Deixe seus dados que nossa equipe entra em contato.</p>
+    <form id="formTrabalhe" onsubmit="return enviarTrabalhe(event)">
+      <div class="field">
+        <label for="tcNome">Nome completo</label>
+        <input type="text" id="tcNome" required placeholder="Seu nome">
+      </div>
+      <div class="field">
+        <label for="tcContato">Telefone ou e-mail</label>
+        <input type="text" id="tcContato" required placeholder="(27) 9 9999-9999">
+      </div>
+      <div class="field">
+        <label for="tcArea">Área de interesse</label>
+        <select id="tcArea">
+          <option>Recepção / Administrativo</option>
+          <option>Professor(a) — Fitness / Musculação</option>
+          <option>Professor(a) — Pilates</option>
+          <option>Professor(a) — Natação / Hidro</option>
+          <option>Professor(a) — Artes Marciais</option>
+          <option>Fisioterapia</option>
+          <option>Razão Fit Personal</option>
+          <option>Outra</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="tcMsg">Mensagem (opcional)</label>
+        <textarea id="tcMsg" placeholder="Conte um pouco da sua experiência"></textarea>
+      </div>
+      <button type="submit" class="btn btn-green" style="width:100%;justify-content:center;">Enviar candidatura</button>
+    </form>
+    <div class="form-success" id="tcSuccess">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+      <h4>Recebemos seu contato!</h4>
+      <p>Nossa equipe vai analisar e retornar em breve. Obrigado pelo interesse.</p>
+    </div>
+  </div>
+</div>
+
+
+<dialog id="saida" aria-labelledby="saidaT">
+  <button type="button" class="fechar" aria-label="Fechar">×</button>
+  <h2 id="saidaT">Este site pode ser seu.</h2>
+  <p>Gostou do que viu? Sua marca merece uma presença assim: rápida, elegante e feita para atrair clientes.</p>
+  <a class="btn" href="https://wa.me/5527996252050?text=Ol%C3%A1%2C%20vi%20o%20site%20da%20proposta%20e%20quero%20um%20assim." target="_blank" rel="noopener">Falar no WhatsApp</a>
+</dialog>
+</body>
+</html>
